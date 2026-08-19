@@ -1,0 +1,10 @@
+json_repair==0.63.2
+jsonref==1.1.0
+jsonschema==4.26.0
+jsonschema-path==0.5.0
+jsonschema-specifications==2025.9.1
+loguru==0.7.3
+orjson==3.11.9
+python-json-logger==4.1.0
+requests==2.34.2
+requests-oauthlib==2.0.0

@@ -1,0 +1,13 @@
+[project]
+name = "ud-dependency-distance-dataset"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "conllu==4.4.2",
+    "json_repair==0.63.2",
+    "jsonref==1.1.0",
+    "jsonschema==4.26.0",
+    "loguru==0.7.3",
+    "orjson==3.11.9",
+    "requests==2.34.2",
+]

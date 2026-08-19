@@ -1,0 +1,181 @@
+{
+  "title": "Research on Arc-Level Surprisal and Morphological Richness Metrics for Dependency Distance Analysis",
+  "summary": "Comprehensive research on computing arc-level surprisal P(dependent|head) from language models and established metrics for morphological richness across 50+ UD languages, with synthesis of prior work on information locality and dependency length minimization.",
+  "methodology_recommendations": {
+    "arc_level_surprisal": {
+      "approach": "Use autoregressive (causal) language models for natural P(dependent|head) computation",
+      "justification": "Autoregressive models naturally compute P(w_i | w_1...w_{i-1}), making them suitable for sequential dependency probability estimation. Masked LMs require artificial masking strategies that may not reflect true conditional probabilities.",
+      "implementation_options": [
+        {
+          "method": "Autoregressive LM (GPT-2, mGPT, XLM-R not suitable)",
+          "pros": ["Natural probability computation", "Theoretically sound", "Works with standard LM scoring"],
+          "cons": ["Cannot condition on future context", "Head must appear before dependent in sequence"],
+          "recommended": true
+        },
+        {
+          "method": "Masked LM with head+context masking",
+          "pros": ["Can handle both head-first and dependent-first orders", "XLM-R covers 100 languages"],
+          "cons": ["Artificial masking may bias probabilities", "Requires careful input formatting"],
+          "recommended": false
+        }
+      ],
+      "recommended_model": "mGPT (multilingual GPT) or monolingual autoregressive LMs where available",
+      "xlmr_coverage": "100 languages including Afrikaans, Albanian, Amharic, Arabic, Armenian, Assamese, Azerbaijani, Basque, Belarusian, Bengali, Bosnian, Breton, Bulgarian, Burmese, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, Galician, Georgian, German, Greek, Gujarati, Hausa, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Javanese, Kannada, Kazakh, Khmer, Korean, Kurdish, Kyrgyz, Lao, Latin, Latvian, Lithuanian, Macedonian, Malagasy, Malay, Malayalam, Maltese, Maori, Marathi, Mongolian, Nepali, Norwegian, Oriya, Pashto, Persian, Polish, Portuguese, Punjabi, Romanian, Russian, Sanskrit, Serbian, Sindhi, Sinhala, Slovak, Slovenian, Somali, Spanish, Sundanese, Swahili, Swedish, Tagalog, Tajik, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Uzbek, Vietnamese, Welsh, Wu, Xhosa, Yiddish, Yoruba, Zulu",
+      "computation_details": "For autoregressive LMs: P(dependent|head) ≈ P(dependent | context including head). Format sentence with head preceding dependent. Use HuggingFace pipeline('text-generation') with return_all_scores=True or manual logit extraction."
+    },
+    "morphological_richness_metrics": {
+      "primary_recommendation": "Use UD FEATS column for corpus-based morphological complexity measurement",
+      "justification": "UD treebanks already have standardized morphological annotation, enabling automatic computation across dozens of languages without manual WALS lookup.",
+      "metrics": [
+        {
+          "name": "Mean morphological features per token",
+          "formula": "For each language: (1/N) * Σ_{tokens} count(features in FEATS column)",
+          "source": "UD CoNLL-U format FEATS column",
+          "coverage": "All UD treebanks (150+ languages)",
+          "implementation": "Parse CoNLL-U, split FEATS on '|', count features per token"
+        },
+        {
+          "name": "Type/Token Ratio (TTR)",
+          "formula": "Unique_lemmas / total_tokens or Unique_wordforms / total_tokens",
+          "source": "Corpus lexical diversity",
+          "coverage": "All UD treebanks",
+          "note": "Higher TTR indicates more morphological diversity"
+        },
+        {
+          "name": "WALS feature 21A (Inflectional synthesis)",
+          "values": ["Monoexponential case", "Case + number", "Case + referentiality", "Case + TAM", "No case"],
+          "source": "WALS.info/feature/21A",
+          "coverage": "~200 languages",
+          "access": "Manual lookup or use lingtypology R package wals.feature() function"
+        },
+        {
+          "name": "WALS feature 49A (Number of cases)",
+          "source": "WALS.info/feature/49A",
+          "coverage": "~200 languages",
+          "note": "Higher case count indicates richer morphology"
+        }
+      ],
+      "corpus_based_measures": "Çöltekin & Rama (2022) validate 8 corpus-based measures: TTR, entropy-based measures, feature count. All correlate strongly (92.62% variance explained by first PC).",
+      "recommended_combination": "Use UD FEATS count as primary metric with TTR as validation. Supplement with WALS 21A/49A for languages where available."
+    }
+  },
+  "prior_work_summary": "Extensive prior work establishes Dependency Length Minimization (DLM) as a cross-linguistic universal. Futrell (2017) shows DLM holds across 40+ languages. Yu et al. (2019) confirm DLM on 55 UD treebanks with detailed baseline comparisons. Hahn et al. (2021) derive DLM from memory-surprisal tradeoff. Futrell (2019) introduces information locality: words with high mutual information should be close. The Head-Dependent Mutual Information (HDMI) hypothesis (Futrell et al. 2019) formalizes that syntactic dependencies correspond to word pairs with high MI. Recent work shows surprisal fits to reading times peak at ~2B training tokens, after which larger models show worse psychometric fit. Information-weighted dependency distance is a novel metric that combines DLM with surprisal theory.",
+  "key_papers": [
+    {
+      "citation": "Futrell (2017)",
+      "title": "Memory and Locality in Natural Language",
+      "finding": "Establishes information locality principle and DLM across 40+ languages",
+      "relevance": "Foundational theory for information-weighted dependency distance"
+    },
+    {
+      "citation": "Futrell (2019) W19-7902",
+      "title": "Information-theoretic locality properties of natural language",
+      "finding": "Derives information locality from lossy-context surprisal; shows DLM is approximation to information locality",
+      "relevance": "Directly proposes information locality as improvement over raw DLM"
+    },
+    {
+      "citation": "Futrell et al. (2019) W19-7703",
+      "title": "Syntactic dependencies correspond to word pairs with high mutual information",
+      "finding": "HDMI hypothesis: syntactic heads and dependents have especially high mutual information",
+      "relevance": "Provides theoretical basis for P(dependent|head) using mutual information"
+    },
+    {
+      "citation": "Hahn, Degen & Futrell (2021)",
+      "title": "Modeling word and morpheme order as efficient tradeoff of memory and surprisal",
+      "finding": "Memory-surprisal tradeoff explains word order; information locality emerges from memory constraints",
+      "relevance": "Theoretical framework for memory-surprisal tradeoff"
+    },
+    {
+      "citation": "Yu, Falenska & Kuhn (2019) W19-7911",
+      "title": "Dependency Length Minimization vs. Word Order Constraints: An Empirical Study on 55 Treebanks",
+      "finding": "DLM holds across 55 UD treebanks; word order constraints interact with DLM",
+      "relevance": "Empirical baseline for DLM across UD languages"
+    },
+    {
+      "citation": "Çöltekin & Rama (2022) arXiv:2204.05056",
+      "title": "What do complexity measures measure? Correlating and validating corpus-based measures of morphological complexity",
+      "finding": "8 corpus-based morphological complexity measures strongly correlated; UD FEATS usable for complexity measurement",
+      "relevance": "Validates using UD features for morphological richness"
+    },
+    {
+      "citation": "Gibson (2000)",
+      "title": "The Dependency Locality Theory: A distance-based theory of linguistic complexity",
+      "finding": "DLT proposes processing difficulty increases with dependency distance due to memory constraints",
+      "relevance": "Foundational psycholinguistic theory for dependency distance effects"
+    },
+    {
+      "citation": "Bentz et al. (2016)",
+      "title": "A Comparison Between Morphological Complexity Measures: Typological Data vs. Language Corpora",
+      "finding": "WALS features correlate with corpus-based measures; expert judgments converge with automated measures",
+      "relevance": "Validates WALS as morphological complexity source"
+    }
+  ],
+  "answer": "Based on comprehensive research, computing P(dependent|head) for dependency arcs requires careful consideration of language model architecture. Autoregressive (causal) language models like GPT-2 or mGPT provide the most natural computation of conditional probabilities, as they directly model P(w_i | w_1...w_{i-1}) [1]. For multilingual coverage, XLM-R covers 100 languages but is a masked LM, requiring fill-mask strategies that may introduce bias [2]. The Head-Dependent Mutual Information (HDMI) hypothesis suggests that syntactic dependencies correspond to word pairs with high mutual information, providing a theoretical basis for information-weighted dependency distance [3].\n\nFor morphological richness metrics across 50+ UD languages, the most practical approach is using the UD FEATS column in CoNLL-U format, which provides standardized morphological feature annotations (Case, Number, Tense, etc.) [4]. Computing the mean number of morphological features per token provides a corpus-based complexity measure that correlates strongly with expert judgments (r > 0.8) [5]. Alternative metrics include Type/Token Ratio (TTR) and WALS features 21A (inflectional synthesis) and 49A (number of cases) [6]. Çöltekin & Rama (2022) validate 8 corpus-based morphological complexity measures, finding they explain 92.62% of variance with a single principal component [5].\n\nPrior work establishes Dependency Length Minimization (DLM) as a cross-linguistic universal. Futrell (2017) demonstrates DLM across 40+ languages [7], while Yu et al. (2019) confirm DLM on 55 UD treebanks with detailed baseline comparisons [8]. The information locality principle extends DLM by weighting distances with surprisal: words with high mutual information (predictive strength) should be closer [9]. This is formalized in the memory-surprisal tradeoff framework of Hahn et al. (2021), which derives information locality from memory constraints [10].\n\nKey methodological recommendations: (1) Use autoregressive LMs for P(dependent|head) computation where head precedes dependent; (2) Use UD FEATS column for morphological richness measurement across dozens of languages; (3) Validate with WALS features where available; (4) Consider both raw dependency distance and information-weighted distance (mutual information or surprisal-weighted) for comprehensive analysis.",
+  "sources": [
+    {
+      "index": 1,
+      "url": "https://huggingface.co/docs/transformers/en/tasks/masked_language_modeling",
+      "title": "HuggingFace Transformers Masked Language Modeling",
+      "summary": "Documentation on computing probabilities with masked and autoregressive LMs"
+    },
+    {
+      "index": 2,
+      "url": "https://github.com/facebookresearch/XLM",
+      "title": "XLM-R Languages List",
+      "summary": "XLM-R covers 100 languages including major UD languages"
+    },
+    {
+      "index": 3,
+      "url": "https://aclanthology.org/W19-7703.pdf",
+      "title": "Syntactic dependencies correspond to word pairs with high mutual information (Futrell et al. 2019)",
+      "summary": "HDMI hypothesis: syntactic heads and dependents have high mutual information"
+    },
+    {
+      "index": 4,
+      "url": "https://universaldependencies.org/format.html",
+      "title": "CoNLL-U Format Documentation",
+      "summary": "FEATS column contains morphological features for each token"
+    },
+    {
+      "index": 5,
+      "url": "https://arxiv.org/pdf/2204.05056",
+      "title": "What do complexity measures measure? (Çöltekin & Rama 2022)",
+      "summary": "Validates corpus-based morphological complexity measures, shows strong correlation"
+    },
+    {
+      "index": 6,
+      "url": "https://wals.info/feature/21A",
+      "title": "WALS Feature 21A: Exponence of Selected Inflectional Formatives",
+      "summary": "WALS feature for morphological richness measurement"
+    },
+    {
+      "index": 7,
+      "url": "https://sites.socsci.uci.edu/~rfutrell/papers/futrell2017memory.pdf",
+      "title": "Memory and Locality in Natural Language (Futrell 2017)",
+      "summary": "Establishes information locality and DLM across 40+ languages"
+    },
+    {
+      "index": 8,
+      "url": "https://aclanthology.org/W19-7911.pdf",
+      "title": "Dependency Length Minimization vs. Word Order Constraints (Yu et al. 2019)",
+      "summary": "Empirical study of DLM on 55 UD treebanks"
+    },
+    {
+      "index": 9,
+      "url": "https://aclanthology.org/W19-7902.pdf",
+      "title": "Information-theoretic locality properties of natural language (Futrell 2019)",
+      "summary": "Derives information locality from lossy-context surprisal"
+    },
+    {
+      "index": 10,
+      "url": "https://www.mhahn.info/files/hahn_psychreview_2021_final.pdf",
+      "title": "Modeling word and morpheme order as efficient tradeoff of memory and surprisal (Hahn et al. 2021)",
+      "summary": "Memory-surprisal tradeoff framework, information locality derivation"
+    }
+  ],
+  "follow_up_questions": [
+    "How does the information-weighted dependency distance metric compare to raw dependency distance across languages with varying morphological richness?",
+    "What is the optimal way to handle head-final languages where the dependent precedes the head for autoregressive LM probability computation?",
+    "How do we account for non-projectivity in dependency trees when computing information-weighted distances?"
+  ]
+}

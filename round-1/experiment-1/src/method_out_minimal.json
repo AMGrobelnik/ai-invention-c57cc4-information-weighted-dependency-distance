@@ -1,0 +1,13 @@
+{
+  "datasets": [
+    {
+      "dataset": "UD_treebanks_pilot",
+      "examples": [
+        {
+          "input": "test input",
+          "output": "test output"
+        }
+      ]
+    }
+  ]
+}

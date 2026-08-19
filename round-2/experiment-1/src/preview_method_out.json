@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "experiment": "information_weighted_dependency_distance",
+    "description": "Test IWDD hypothesis across 10 UD treebanks",
+    "correlations": {
+      "RDD_vs_morph": {
+        "pearson_r": -0.2111843701943525,
+        "pearson_p": 0.5580918573901935,
+        "spearman_rho": -0.18787878787878787,
+        "spearman_p": 0.6032176100292089
+      },
+      "IWDD_vs_morph": {
+        "pearson_r": -0.21118437019435243,
+        "pearson_p": 0.558091857390194,
+        "spearman_rho": -0.18787878787878787,
+        "spearman_p": 0.6032176100292089
+      }
+    },
+    "steiger_z_test": {
+      "z_statistic": 0.0,
+      "p_value_one_tailed": 1.0,
+      "hypothesis_confirmed": false
+    },
+    "cv_comparison": {
+      "CV_RDD": 0.24224223099280046,
+      "CV_IWDD": 0.24224223099280043,
+      "IWDD_more_constant": true
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "UD_zh",
+      "examples": [
+        {
+          "input": "{\"language\": \"zh\", \"treebank\": \"UD_Chinese-GSD\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 3.192481884057971, \"RDD_std\": 0.903548159213826, \"IWDD\": 4.788722826086956, \"IWDD_std\": 1.3553222388207389, \"morphological_richness\": 0.10638297872340426, \"n_arcs\": 94, \"mean_sentence_length\":...",
+          "metadata_language": "zh",
+          "predict_RDD": "3.192481884057971",
+          "predict_IWDD": "4.788722826086956"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_en",
+      "examples": [
+        {
+          "input": "{\"language\": \"en\", \"treebank\": \"UD_English-EWT\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 2.0772893772893775, \"RDD_std\": 0.18016691204652396, \"IWDD\": 3.1159340659340664, \"IWDD_std\": 0.27025036806978603, \"morphological_richness\": 1.09375, \"n_arcs\": 64, \"mean_sentence_length\": 21.333...",
+          "metadata_language": "en",
+          "predict_RDD": "2.0772893772893775",
+          "predict_IWDD": "3.1159340659340664"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_fi",
+      "examples": [
+        {
+          "input": "{\"language\": \"fi\", \"treebank\": \"UD_Finnish-TDT\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 1.8472222222222223, \"RDD_std\": 0.07081971546656649, \"IWDD\": 2.7708333333333335, \"IWDD_std\": 0.10622957319984969, \"morphological_richness\": 1.903225806451613, \"n_arcs\": 31, \"mean_sentence_lengt...",
+          "metadata_language": "fi",
+          "predict_RDD": "1.8472222222222223",
+          "predict_IWDD": "2.7708333333333335"
+        }
+      ]
+    }
+  ]
+}

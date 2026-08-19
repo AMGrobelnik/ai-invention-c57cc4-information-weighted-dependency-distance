@@ -1,0 +1,5 @@
+# sent_id = fi-1
+# text = Sentence 1
+1	Kissa	cat	NOUN	NN	_	2	nsubj	_	_
+2	juoksee	run	VERB	VB	_	0	root	_	_
+

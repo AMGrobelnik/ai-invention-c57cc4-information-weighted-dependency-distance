@@ -1,0 +1,6 @@
+# sent_id = tr-1
+# text = Sentence 1
+1	Kedi	kedi	NOUN	NN	_	3	nsubj	_	_
+2	hızlı	hızlı	ADJ	JJ	_	3	amod	_	_
+3	koşuyor	koş	VERB	VVFIN	_	0	root	_	_
+

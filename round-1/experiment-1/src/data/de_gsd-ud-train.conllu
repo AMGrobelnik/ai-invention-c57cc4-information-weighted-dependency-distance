@@ -1,0 +1,6 @@
+# sent_id = de-1
+# text = Sentence 1
+1	Der	den	DET	ART	_	2	det	_	_
+2	Katze	Katze	NOUN	NN	_	3	nsubj	_	_
+3	saß	sitzen	VERB	VVFIN	_	0	root	_	_
+

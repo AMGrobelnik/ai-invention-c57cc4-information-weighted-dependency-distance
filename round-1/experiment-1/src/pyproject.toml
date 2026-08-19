@@ -1,0 +1,17 @@
+[project]
+name = "iwdd-pilot"
+version = "0.1.0"
+description = "Pilot experiment for IWDD computation on UD treebanks"
+requires-python = ">=3.12"
+dependencies = [
+    "conllu==6.0.0",
+    "numpy==2.5.2",
+    "scipy==1.18.0",
+    "pandas==3.0.5",
+    "scikit-learn==1.9.0",
+    "requests==2.34.2",
+    "loguru==0.7.3",
+    "torch==2.13.0+cpu",
+    "transformers==5.15.0",
+    "nltk==3.10.3",
+]

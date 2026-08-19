@@ -1,0 +1,81 @@
+{
+  "experiment": "pilot_iwdd",
+  "timestamp": "2026-08-18T22:28:32.324791",
+  "results": {
+    "languages": [
+      "en",
+      "de",
+      "tr",
+      "es"
+    ],
+    "rdd_values": [
+      1.0,
+      1.0,
+      1.5,
+      1.0
+    ],
+    "iwdd_values": [
+      1.5728922848895799,
+      1.2424533248940002,
+      1.6479184330021646,
+      1.2424533248940002
+    ],
+    "morph_values": [
+      0.5,
+      2.0,
+      3.0,
+      1.5
+    ],
+    "rdd_morph_corr": [
+      0.8006407690254355,
+      0.19935923097456465
+    ],
+    "rdd_morph_spearman": [
+      0.7745966692414834,
+      0.22540333075851665
+    ],
+    "iwdd_morph_corr": [
+      0.13993359598952967,
+      0.8600664040104704
+    ],
+    "iwdd_morph_spearman": [
+      0.316227766016838,
+      0.683772233983162
+    ],
+    "cv_rdd": 0.19245008972987523,
+    "cv_iwdd": 0.1303102951514689,
+    "correlation_diff": 0.6607071730359058,
+    "n_languages": 4
+  },
+  "per_language": {
+    "en": {
+      "rdd": 1.0,
+      "iwdd": 1.5728922848895799,
+      "morph_richness": 0.5,
+      "n_sentences": 2
+    },
+    "de": {
+      "rdd": 1.0,
+      "iwdd": 1.2424533248940002,
+      "morph_richness": 2.0,
+      "n_sentences": 1
+    },
+    "tr": {
+      "rdd": 1.5,
+      "iwdd": 1.6479184330021646,
+      "morph_richness": 3.0,
+      "n_sentences": 1
+    },
+    "es": {
+      "rdd": 1.0,
+      "iwdd": 1.2424533248940002,
+      "morph_richness": 1.5,
+      "n_sentences": 1
+    }
+  },
+  "hypothesis_status": {
+    "rdd_correlates_with_morphology": "False",
+    "iwdd_correlates_less": "True",
+    "iwdd_less_variable": "True"
+  }
+}

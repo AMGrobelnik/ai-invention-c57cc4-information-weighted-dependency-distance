@@ -1,0 +1,13 @@
+numpy
+scipy
+pandas
+loguru
+matplotlib
+seaborn
+scikit-learn
+requests
+tqdm
+psutil
+# Optional: for full IWDD computation with language model
+# torch
+# transformers

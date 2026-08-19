@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "experiment": "information_weighted_dependency_distance",
+    "description": "Test IWDD hypothesis across 10 UD treebanks",
+    "correlations": {
+      "RDD_vs_morph": {
+        "pearson_r": -0.2111843701943525,
+        "pearson_p": 0.5580918573901935,
+        "spearman_rho": -0.18787878787878787,
+        "spearman_p": 0.6032176100292089
+      },
+      "IWDD_vs_morph": {
+        "pearson_r": -0.21118437019435243,
+        "pearson_p": 0.558091857390194,
+        "spearman_rho": -0.18787878787878787,
+        "spearman_p": 0.6032176100292089
+      }
+    },
+    "steiger_z_test": {
+      "z_statistic": 0.0,
+      "p_value_one_tailed": 1.0,
+      "hypothesis_confirmed": false
+    },
+    "cv_comparison": {
+      "CV_RDD": 0.24224223099280046,
+      "CV_IWDD": 0.24224223099280043,
+      "IWDD_more_constant": true
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "UD_zh",
+      "examples": [
+        {
+          "input": "{\"language\": \"zh\", \"treebank\": \"UD_Chinese-GSD\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 3.192481884057971, \"RDD_std\": 0.903548159213826, \"IWDD\": 4.788722826086956, \"IWDD_std\": 1.3553222388207389, \"morphological_richness\": 0.10638297872340426, \"n_arcs\": 94, \"mean_sentence_length\": 31.333333333333332}",
+          "metadata_language": "zh",
+          "predict_RDD": "3.192481884057971",
+          "predict_IWDD": "4.788722826086956"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_en",
+      "examples": [
+        {
+          "input": "{\"language\": \"en\", \"treebank\": \"UD_English-EWT\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 2.0772893772893775, \"RDD_std\": 0.18016691204652396, \"IWDD\": 3.1159340659340664, \"IWDD_std\": 0.27025036806978603, \"morphological_richness\": 1.09375, \"n_arcs\": 64, \"mean_sentence_length\": 21.333333333333332}",
+          "metadata_language": "en",
+          "predict_RDD": "2.0772893772893775",
+          "predict_IWDD": "3.1159340659340664"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_fi",
+      "examples": [
+        {
+          "input": "{\"language\": \"fi\", \"treebank\": \"UD_Finnish-TDT\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 1.8472222222222223, \"RDD_std\": 0.07081971546656649, \"IWDD\": 2.7708333333333335, \"IWDD_std\": 0.10622957319984969, \"morphological_richness\": 1.903225806451613, \"n_arcs\": 31, \"mean_sentence_length\": 10.333333333333334}",
+          "metadata_language": "fi",
+          "predict_RDD": "1.8472222222222223",
+          "predict_IWDD": "2.7708333333333335"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_fr",
+      "examples": [
+        {
+          "input": "{\"language\": \"fr\", \"treebank\": \"UD_French-GSD\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 2.2654287521460197, \"RDD_std\": 0.20462571509912633, \"IWDD\": 3.3981431282190293, \"IWDD_std\": 0.3069385726486893, \"morphological_richness\": 1.9444444444444444, \"n_arcs\": 72, \"mean_sentence_length\": 24.0}",
+          "metadata_language": "fr",
+          "predict_RDD": "2.2654287521460197",
+          "predict_IWDD": "3.3981431282190293"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_de",
+      "examples": [
+        {
+          "input": "{\"language\": \"de\", \"treebank\": \"UD_German-GSD\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 1.7103174603174602, \"RDD_std\": 0.3061990749819116, \"IWDD\": 2.5654761904761902, \"IWDD_std\": 0.4592986124728673, \"morphological_richness\": 2.225806451612903, \"n_arcs\": 31, \"mean_sentence_length\": 10.333333333333334}",
+          "metadata_language": "de",
+          "predict_RDD": "1.7103174603174602",
+          "predict_IWDD": "2.5654761904761902"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_id",
+      "examples": [
+        {
+          "input": "{\"language\": \"id\", \"treebank\": \"UD_Indonesian-GSD\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 1.864102564102564, \"RDD_std\": 0.1901243580709398, \"IWDD\": 2.796153846153846, \"IWDD_std\": 0.2851865371064097, \"morphological_richness\": 0.5492957746478874, \"n_arcs\": 71, \"mean_sentence_length\": 23.666666666666668}",
+          "metadata_language": "id",
+          "predict_RDD": "1.864102564102564",
+          "predict_IWDD": "2.796153846153846"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_it",
+      "examples": [
+        {
+          "input": "{\"language\": \"it\", \"treebank\": \"UD_Italian-ISDT\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 1.3805555555555555, \"RDD_std\": 0.6482288309570553, \"IWDD\": 2.0708333333333333, \"IWDD_std\": 0.9723432464355831, \"morphological_richness\": 1.6744186046511629, \"n_arcs\": 43, \"mean_sentence_length\": 14.333333333333334}",
+          "metadata_language": "it",
+          "predict_RDD": "1.3805555555555555",
+          "predict_IWDD": "2.0708333333333333"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_es",
+      "examples": [
+        {
+          "input": "{\"language\": \"es\", \"treebank\": \"UD_Spanish-AnCora\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 2.9600847181492345, \"RDD_std\": 0.4584250107317487, \"IWDD\": 4.440127077223852, \"IWDD_std\": 0.6876375160976232, \"morphological_richness\": 1.5918367346938775, \"n_arcs\": 98, \"mean_sentence_length\": 32.666666666666664}",
+          "metadata_language": "es",
+          "predict_RDD": "2.9600847181492345",
+          "predict_IWDD": "4.440127077223852"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_tr",
+      "examples": [
+        {
+          "input": "{\"language\": \"tr\", \"treebank\": \"UD_Turkish-IMST\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 2.3814102564102564, \"RDD_std\": 1.0834945260141813, \"IWDD\": 3.5721153846153846, \"IWDD_std\": 1.6252417890212718, \"morphological_richness\": 3.2203389830508473, \"n_arcs\": 59, \"mean_sentence_length\": 19.666666666666668}",
+          "metadata_language": "tr",
+          "predict_RDD": "2.3814102564102564",
+          "predict_IWDD": "3.5721153846153846"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_vi",
+      "examples": [
+        {
+          "input": "{\"language\": \"vi\", \"treebank\": \"UD_Vietnamese-VTB\", \"n_sentences\": 3}",
+          "output": "{\"RDD\": 2.066666666666667, \"RDD_std\": 0.24944382578492938, \"IWDD\": 3.1, \"IWDD_std\": 0.3741657386773939, \"morphological_richness\": 0.0, \"n_arcs\": 45, \"mean_sentence_length\": 15.0}",
+          "metadata_language": "vi",
+          "predict_RDD": "2.066666666666667",
+          "predict_IWDD": "3.1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# sent_id = en-1
+# text = Sentence 1
+1	The	the	DET	DT	_	2	det	_	_
+2	cat	cat	NOUN	NN	_	3	nsubj	_	_
+3	sat	sit	VERB	VBD	_	0	root	_	_
+
+# sent_id = en-2
+# text = Sentence 2
+1	I	I	PRON	PRP	_	2	nsubj	_	_
+2	eat	eat	VERB	VBP	_	0	root	_	_
+3	apples	apple	NOUN	NNS	_	2	obj	_	_
+

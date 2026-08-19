@@ -1,0 +1,82 @@
+{
+  "datasets": [
+    {
+      "dataset": "UD_Arabic-PADT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"\\u0628\\u0631\\u0644\\u064a\\u0646\", \"\\u062a\\u0631\\u0641\\u0636\", \"\\u062d\\u0635\\u0648\\u0644\", \"\\u0634\\u0631\\u0643\\u0629\", \"\\u0627\\u0645\\u064a\\u0631\\u0643\\u064a\\u0629\", \"\\u0639\\u0644\\u0649\", \"\\...",
+          "output": "{\"heads\": [1, 0, 1, 2, 3, 6, 2, 6, 7, 10, 8, 10, 8], \"deprels\": [\"nsubj\", \"root\", \"obj\", \"nmod\", \"amod\", \"case\", \"nmod\", \"nmod\", \"nmod\", \"punct\", \"nmod\", \"punct\", \"amod\"], \"sentence_length\": 13, \"is_p...",
+          "metadata_language": "ar",
+          "metadata_treebank": "UD_Arabic-PADT",
+          "metadata_sentence_id": "afp.20000715.0075:p1u1"
+        },
+        {
+          "input": "{\"tokens\": [\"\\u0628\\u0631\\u0644\\u064a\\u0646\", \"15\", \"-\", \"7\", \"(\", \"\\u0627\\u0641\", \"\\u0628\", \")\", \"-\", \"\\u0627\\u0641\\u0627\\u062f\\u062a\", \"\\u0635\\u062d\\u064a\\u0641\\u0629\", \"\\u0627\\u0644\\u0627\\u062d\\u06...",
+          "output": "{\"heads\": [0, 0, 3, 1, 6, 6, 0, 6, 9, 0, 9, 10, 10, 16, 16, 16, 10, 16, 19, 0, 9, 19, 19, 21, 22, 28, 28, 27, 25, 9, 28, 29, 30, 34, 34, 30, 34, 37, 29, 0, 39, 37, 39, 40, 43, 40, 43, 43, 47, 29, 47, ...",
+          "metadata_language": "ar",
+          "metadata_treebank": "UD_Arabic-PADT",
+          "metadata_sentence_id": "afp.20000715.0075:p2u1"
+        },
+        {
+          "input": "{\"tokens\": [\"\\u0648\\u0641\\u064a\", \"\\u0648\", \"\\u0641\\u064a\", \"\\u0646\\u064a\\u0633\\u0627\\u0646\", \"/\", \"\\u0627\\u0628\\u0631\\u064a\\u0644\", \"\\u0627\\u0644\\u0645\\u0627\\u0636\\u064a\", \"\\u060c\", \"\\u062a\\u062e\\u06...",
+          "output": "{\"heads\": [0, 0, 2, 7, 4, 2, 2, 5, 0, 7, 8, 11, 7, 14, 14, 11, 14, 17, 11, 17, 18, 18, 20, 25, 25, 25, 7, 25, 25, 25, 28, 29, 32, 29, 32, 32, 32, 29, 36, 37, 0, 40, 37, 40, 43, 37, 0], \"deprels\": [\"_\"...",
+          "metadata_language": "ar",
+          "metadata_treebank": "UD_Arabic-PADT",
+          "metadata_sentence_id": "afp.20000715.0075:p3u1"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Chinese-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"\\u770b\\u4f3c\", \"\\u7c21\\u55ae\", \"\\uff0c\", \"\\u53ea\", \"\\u662f\", \"\\u4e8c\", \"\\u9078\", \"\\u4e00\", \"\\u505a\", \"\\u6c7a\\u64c7\", \"\\uff0c\", \"\\u4f46\", \"\\u5176\\u5be6\", \"\\u4ed6\\u5011\", \"\\u4ee3\\u8868\", \"\\...",
+          "output": "{\"heads\": [4, 0, 0, 4, 0, 6, 8, 6, 4, 8, 21, 21, 21, 14, 21, 14, 21, 18, 21, 18, 21, 4, 23, 4, 23, 23, 25, 29, 27, 25, 38, 38, 38, 32, 35, 38, 35, 38, 4, 4], \"deprels\": [\"advcl\", \"xcomp\", \"punct\", \"ad...",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s1"
+        },
+        {
+          "input": "{\"tokens\": [\"\\u5176\", \"\\u4fbf\\u7576\", \"\\u90fd\\u662f\", \"\\u8cb7\\u4f86\", \"\\u7684\", \"\\uff0c\", \"\\u5c31\\u7b97\", \"\\u52a0\\u71b1\", \"\\u4e5f\\u662f\", \"\\u7531\", \"\\u5abd\\u5abd\", \"\\u8ca0\\u8cac\", \"\\uff08\", \"\\u5f8c\\u4...",
+          "output": "{\"heads\": [1, 3, 3, 0, 3, 3, 7, 9, 9, 3, 11, 9, 16, 14, 16, 16, 9, 16, 17, 18, 16, 27, 27, 27, 27, 26, 24, 9, 9], \"deprels\": [\"nmod\", \"nsubj:pass\", \"aux\", \"root\", \"discourse\", \"punct\", \"case\", \"csubj\"...",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s2"
+        },
+        {
+          "input": "{\"tokens\": [\"\\u9019\", \"\\u6b21\", \"\\u904a\\u884c\", \"\\u6700\\u5927\", \"\\u7684\", \"\\u7279\\u8272\", \"\\uff0c\", \"\\u5728\", \"\\u65bc\", \"\\u8d8a\\u4f86\\u8d8a\", \"\\u591a\", \"\\u5e74\\u8f15\", \"\\u4eba\", \"\\u4e0a\\u8857\", \"\\u904...",
+          "output": "{\"heads\": [2, 0, 5, 5, 3, 7, 5, 0, 7, 12, 12, 12, 14, 14, 7, 18, 18, 18, 7, 20, 23, 20, 23, 18, 7], \"deprels\": [\"det\", \"clf\", \"nmod\", \"amod\", \"mark:rel\", \"nsubj\", \"punct\", \"root\", \"mark\", \"amod\", \"amo...",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s3"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Dutch-Alpino",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Dat\", \"is\", \"alvast\", \"meegenomen\", \",\", \"mocht\", \"over\", \"zes\", \"maanden\", \"blijken\", \"dat\", \"de\", \"inhoud\", \"tegenvalt\", \".\"], \"upos\": [\"PRON\", \"AUX\", \"ADV\", \"VERB\", \"PUNCT\", \"AUX\", \"AD...",
+          "output": "{\"heads\": [3, 3, 3, 0, 9, 9, 8, 8, 9, 3, 13, 12, 13, 9, 3], \"deprels\": [\"nsubj:pass\", \"aux:pass\", \"advmod\", \"root\", \"punct\", \"aux\", \"case\", \"nummod\", \"obl\", \"advcl\", \"mark\", \"det\", \"nsubj\", \"csubj\", \"...",
+          "metadata_language": "nl",
+          "metadata_treebank": "UD_Dutch-Alpino",
+          "metadata_sentence_id": "WR-P-P-H-0000000089\\WR-P-P-H-0000000089.p.12.s.2"
+        },
+        {
+          "input": "{\"tokens\": [\"De\", \"breuk\", \"in\", \"de\", \"federale\", \"regering\", \"van\", \"Joegoslavi\\u00eb\", \"kan\", \"volgens\", \"de\", \"Servische\", \"premier\", \"Djindjic\", \"nog\", \"worden\", \"gelijmd\", \".\"], \"upos\": [\"DET\", ...",
+          "output": "{\"heads\": [1, 16, 5, 5, 5, 1, 7, 5, 16, 12, 12, 12, 16, 12, 16, 16, 0, 16], \"deprels\": [\"det\", \"nsubj:pass\", \"case\", \"det\", \"amod\", \"nmod\", \"case\", \"nmod\", \"aux\", \"case\", \"det\", \"amod\", \"obl\", \"appos\"...",
+          "metadata_language": "nl",
+          "metadata_treebank": "UD_Dutch-Alpino",
+          "metadata_sentence_id": "WR-P-P-H-0000000094\\WR-P-P-H-0000000094.p.1.s.2"
+        },
+        {
+          "input": "{\"tokens\": [\"Met\", \"hervormingen\", \",\", \"niet\", \"met\", \"nieuwe\", \"verkiezingen\", \".\"], \"upos\": [\"ADP\", \"NOUN\", \"PUNCT\", \"ADV\", \"ADP\", \"ADJ\", \"NOUN\", \"PUNCT\"], \"feats\": [{}, {\"Number\": \"Plur\"}, {}, {},...",
+          "output": "{\"heads\": [1, 0, 6, 6, 6, 6, 1, 1], \"deprels\": [\"case\", \"root\", \"punct\", \"advmod\", \"case\", \"amod\", \"parataxis\", \"punct\"], \"sentence_length\": 8, \"is_projective\": true}",
+          "metadata_language": "nl",
+          "metadata_treebank": "UD_Dutch-Alpino",
+          "metadata_sentence_id": "WR-P-P-H-0000000094\\WR-P-P-H-0000000094.p.1.s.3"
+        }
+      ]
+    }
+  ]
+}

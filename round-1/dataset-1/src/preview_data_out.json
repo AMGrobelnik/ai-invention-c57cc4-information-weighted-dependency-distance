@@ -1,0 +1,124 @@
+{
+  "datasets": [
+    {
+      "dataset": "UD_Chinese-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"\\u770b\\u4f3c\", \"\\u7c21\\u55ae\", \"\\uff0c\", \"\\u53ea\", \"\\u662f\", \"\\u4e8c\", \"\\u9078\", \"\\u4e00\", \"\\u505a\", \"\\u6c7a\\u64c7\", \"\\uff0c\", \"\\u4f46\", \"\\u5176\\u5be6\", \"\\u4ed6\\u5011\", \"\\u4ee3\\u8868\", \"\\...",
+          "output": "{\"heads\": [4, 0, 0, 4, 0, 6, 8, 6, 4, 8, 21, 21, 21, 14, 21, 14, 21, 18, 21, 18, 21, 4, 23, 4, 23, 23, 25, 29, 27, 25, 38, 38, 38, 32, 35, 38, 35, 38, 4, 4], \"deprels\": [\"advcl\", \"xcomp\", \"punct\", \"ad...",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s1"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_English-EWT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Al\", \"-\", \"Zaman\", \":\", \"American\", \"forces\", \"killed\", \"Shaikh\", \"Abdullah\", \"al\", \"-\", \"Ani\", \",\", \"the\", \"preacher\", \"at\", \"the\", \"mosque\", \"in\", \"the\", \"town\", \"of\", \"Qaim\", \",\", \"nea...",
+          "output": "{\"heads\": [0, 2, 0, 6, 5, 6, 0, 6, 7, 7, 11, 7, 14, 14, 7, 17, 17, 14, 20, 20, 17, 22, 20, 27, 27, 27, 27, 20, 0], \"deprels\": [\"root\", \"punct\", \"flat\", \"punct\", \"amod\", \"nsubj\", \"parataxis\", \"obj\", \"f...",
+          "metadata_language": "en",
+          "metadata_treebank": "UD_English-EWT",
+          "metadata_sentence_id": "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Finnish-TDT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"J\\u00e4\\u00e4ll\\u00e4\", \"k\\u00e4vely\", \"avaa\", \"aina\", \"hauskoja\", \"ja\", \"erikoisia\", \"n\\u00e4k\\u00f6kulmia\", \"kaupunkiin\", \".\"], \"upos\": [\"NOUN\", \"NOUN\", \"VERB\", \"ADV\", \"ADJ\", \"CCONJ\", \"...",
+          "output": "{\"heads\": [1, 2, 0, 2, 7, 6, 4, 2, 7, 2], \"deprels\": [\"nmod\", \"nsubj\", \"root\", \"advmod\", \"amod\", \"cc\", \"conj\", \"obj\", \"nmod\", \"punct\"], \"sentence_length\": 10, \"is_projective\": true}",
+          "metadata_language": "fi",
+          "metadata_treebank": "UD_Finnish-TDT",
+          "metadata_sentence_id": "b101.2"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_French-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Les\", \"commotions\", \"c\\u00e9r\\u00e9brales\", \"sont\", \"devenu\", \"si\", \"courantes\", \"dans\", \"ce\", \"sport\", \"qu'\", \"on\", \"les\", \"consid\\u00e9re\", \"presque\", \"comme\", \"la\", \"routine\", \".\"], \"u...",
+          "output": "{\"heads\": [1, 4, 1, 4, 0, 6, 4, 9, 9, 6, 13, 13, 13, 5, 13, 17, 17, 13, 4], \"deprels\": [\"det\", \"nsubj\", \"amod\", \"aux:tense\", \"root\", \"advmod\", \"xcomp\", \"case\", \"det\", \"obl:mod\", \"mark\", \"nsubj\", \"obj\"...",
+          "metadata_language": "fr",
+          "metadata_treebank": "UD_French-GSD",
+          "metadata_sentence_id": "fr-ud-train_00001"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_German-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Sehr\", \"gute\", \"Beratung\", \",\", \"schnelle\", \"Behebung\", \"der\", \"Probleme\", \",\", \"so\", \"stelle\", \"ich\", \"mir\", \"Kundenservice\", \"vor\", \".\"], \"upos\": [\"ADV\", \"ADJ\", \"NOUN\", \"PUNCT\", \"ADJ\", ...",
+          "output": "{\"heads\": [1, 2, 0, 5, 5, 2, 7, 5, 10, 10, 2, 10, 10, 10, 10, 2], \"deprels\": [\"advmod\", \"amod\", \"root\", \"punct\", \"amod\", \"conj\", \"det\", \"nmod\", \"punct\", \"advmod\", \"parataxis\", \"nsubj\", \"obl:arg\", \"obj...",
+          "metadata_language": "de",
+          "metadata_treebank": "UD_German-GSD",
+          "metadata_sentence_id": "train-s1"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Indonesian-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Sembungan\", \"adalah\", \"sebuah\", \"desa\", \"yang\", \"terletak\", \"di\", \"kecamatan\", \"Kejajar\", \",\", \"kabupaten\", \"Wonosobo\", \",\", \"Jawa\", \"Tengah\", \",\", \"Indonesia\", \".\"], \"upos\": [\"PROPN\", \"A...",
+          "output": "{\"heads\": [3, 3, 3, 0, 5, 3, 7, 5, 7, 10, 7, 10, 13, 10, 13, 16, 13, 3], \"deprels\": [\"nsubj\", \"cop\", \"det\", \"root\", \"nsubj:pass\", \"acl:relcl\", \"case\", \"obl\", \"nmod\", \"punct\", \"appos\", \"nmod\", \"punct\",...",
+          "metadata_language": "id",
+          "metadata_treebank": "UD_Indonesian-GSD",
+          "metadata_sentence_id": "train-s1"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Italian-ISDT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Gas\", \"dalla\", \"da\", \"la\", \"statua\", \".\"], \"upos\": [\"NOUN\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Gender\": \"Masc\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing...",
+          "output": "{\"heads\": [0, 0, 3, 3, 0, 0], \"deprels\": [\"root\", \"_\", \"case\", \"det\", \"nmod\", \"punct\"], \"sentence_length\": 6, \"is_projective\": true}",
+          "metadata_language": "it",
+          "metadata_treebank": "UD_Italian-ISDT",
+          "metadata_sentence_id": "isst_tanl-2"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Spanish-AnCora",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Las\", \"reservas\", \"de\", \"oro\", \"y\", \"divisas\", \"de\", \"Rusia\", \"subieron\", \"800\", \"millones\", \"de\", \"d\\u00f3lares\", \"y\", \"el\", \"26\", \"de\", \"mayo\", \"equival\\u00edan\", \"a\", \"19.100\", \"millon...",
+          "output": "{\"heads\": [1, 8, 3, 1, 5, 3, 7, 1, 25, 10, 8, 12, 10, 18, 15, 18, 17, 15, 8, 21, 21, 18, 23, 21, 8, 0, 25, 28, 25, 0, 31, 31, 28, 31, 25], \"deprels\": [\"det\", \"nsubj\", \"case\", \"nmod\", \"cc\", \"conj\", \"ca...",
+          "metadata_language": "es",
+          "metadata_treebank": "UD_Spanish-AnCora",
+          "metadata_sentence_id": "3LB-CAST-104_c-1-s1"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Turkish-IMST",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"\\u015eimdi\", \"hi\\u00e7bir\", \"\\u015feye\", \"yaramad\\u0131klar\\u0131n\\u0131\", \"d\\u00fc\\u015f\\u00fcnsem\", \"de\", \",\", \"ya\\u015fayabilmek\", \"i\\u00e7in\", \"yazmak\", \"!\", \"B\\u00f6ylece\", \",\", \"o\",...",
+          "output": "{\"heads\": [4, 4, 1, 1, 9, 4, 4, 9, 7, 31, 9, 30, 30, 29, 22, 16, 14, 16, 21, 21, 21, 22, 23, 29, 27, 26, 24, 29, 29, 30, 31, 0, 31], \"deprels\": [\"advmod\", \"ccomp\", \"compound\", \"compound\", \"nmod\", \"mar...",
+          "metadata_language": "tr",
+          "metadata_treebank": "UD_Turkish-IMST",
+          "metadata_sentence_id": "00006231_1"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Vietnamese-VTB",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"T\\u00f4i\", \"nh\\u1edb\", \"l\\u1eddi\", \"anh\", \"ch\\u1ee7 t\\u1ecbch\", \"x\\u00e3\", \"B\\u00f9i V\\u0103n Luy\\u1ebfn\", \"nh\\u1eafc\", \"\\u0111i\", \"nh\\u1eafc\", \"l\\u1ea1i\", \":\", \"\\\"\", \"Coi b\\u1ed9\", \"nh\\u...",
+          "output": "{\"heads\": [1, 0, 1, 4, 7, 4, 4, 2, 7, 7, 7, 14, 14, 14, 1, 16, 14, 16, 14], \"deprels\": [\"nsubj\", \"root\", \"obj\", \"clf:det\", \"nsubj\", \"nmod\", \"appos\", \"acl\", \"flat:redup\", \"flat:redup\", \"flat:redup\", \"p...",
+          "metadata_language": "vi",
+          "metadata_treebank": "UD_Vietnamese-VTB",
+          "metadata_sentence_id": "train-s1"
+        }
+      ]
+    }
+  ]
+}

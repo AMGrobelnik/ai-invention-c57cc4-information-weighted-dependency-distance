@@ -1,0 +1,264 @@
+{
+  "datasets": [
+    {
+      "dataset": "UD_Chinese-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"\\u770b\\u4f3c\", \"\\u7c21\\u55ae\", \"\\uff0c\", \"\\u53ea\", \"\\u662f\", \"\\u4e8c\", \"\\u9078\", \"\\u4e00\", \"\\u505a\", \"\\u6c7a\\u64c7\", \"\\uff0c\", \"\\u4f46\", \"\\u5176\\u5be6\", \"\\u4ed6\\u5011\", \"\\u4ee3\\u8868\", \"\\u7684\", \"\\u662f\", \"\\u4f60\", \"\\u5468\\u906d\", \"\\u7684\", \"\\u89aa\\u670b\", \"\\u597d\\u53cb\", \"\\uff0c\", \"\\u8a66\", \"\\u8457\", \"\\u7d66\", \"\\u4f60\", \"\\u4e0d\\u540c\", \"\\u7684\", \"\\u610f\\u898b\", \"\\uff0c\", \"\\u4f46\", \"\\u8ffd\\u6839\\u7a76\\u5e95\", \"\\uff0c\", \"\\u6700\\u5f8c\", \"\\u6c7a\\u5b9a\", \"\\u7684\", \"\\u9084\\u662f\", \"\\u81ea\\u5df1\", \"\\u3002\"], \"upos\": [\"VERB\", \"ADJ\", \"PUNCT\", \"ADV\", \"VERB\", \"NUM\", \"VERB\", \"NUM\", \"VERB\", \"NOUN\", \"PUNCT\", \"SCONJ\", \"ADV\", \"PRON\", \"VERB\", \"SCONJ\", \"AUX\", \"PRON\", \"NOUN\", \"PART\", \"NOUN\", \"NOUN\", \"PUNCT\", \"VERB\", \"AUX\", \"VERB\", \"PRON\", \"ADJ\", \"SCONJ\", \"NOUN\", \"PUNCT\", \"SCONJ\", \"VERB\", \"PUNCT\", \"NOUN\", \"VERB\", \"SCONJ\", \"AUX\", \"PRON\", \"PUNCT\"], \"feats\": [{}, {}, {}, {}, {}, {\"NumType\": \"Card\"}, {}, {\"NumType\": \"Card\"}, {}, {}, {}, {}, {}, {\"Number\": \"Plur\", \"Person\": \"3\"}, {}, {}, {}, {\"Person\": \"2\"}, {}, {\"Case\": \"Gen\"}, {}, {}, {}, {}, {\"Aspect\": \"Prog\"}, {}, {\"Person\": \"2\"}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [4, 0, 0, 4, 0, 6, 8, 6, 4, 8, 21, 21, 21, 14, 21, 14, 21, 18, 21, 18, 21, 4, 23, 4, 23, 23, 25, 29, 27, 25, 38, 38, 38, 32, 35, 38, 35, 38, 4, 4], \"deprels\": [\"advcl\", \"xcomp\", \"punct\", \"advmod\", \"root\", \"obl\", \"advcl\", \"obj\", \"xcomp\", \"obj\", \"punct\", \"mark\", \"advmod\", \"nsubj\", \"csubj\", \"mark:rel\", \"cop\", \"nsubj\", \"nmod\", \"case\", \"nmod\", \"parataxis\", \"punct\", \"parataxis\", \"aux\", \"xcomp\", \"iobj\", \"amod\", \"mark:rel\", \"obj\", \"punct\", \"mark\", \"acl\", \"punct\", \"nmod:tmod\", \"csubj\", \"mark:rel\", \"cop\", \"parataxis\", \"punct\"], \"sentence_length\": 40, \"is_projective\": true}",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s1"
+        },
+        {
+          "input": "{\"tokens\": [\"\\u5176\", \"\\u4fbf\\u7576\", \"\\u90fd\\u662f\", \"\\u8cb7\\u4f86\", \"\\u7684\", \"\\uff0c\", \"\\u5c31\\u7b97\", \"\\u52a0\\u71b1\", \"\\u4e5f\\u662f\", \"\\u7531\", \"\\u5abd\\u5abd\", \"\\u8ca0\\u8cac\", \"\\uff08\", \"\\u5f8c\\u4f86\", \"\\u63ed\\u66c9\", \"\\u5176\\u5be6\", \"\\u662f\", \"\\u907f\\u514d\", \"\\u5e36\\u4f86\", \"\\u5384\\u904b\", \"\\uff09\", \"\\uff0c\", \"\\u7236\\u89aa\", \"\\u5247\", \"\\u5728\", \"\\u96fb\\u8996\", \"\\u53f0\", \"\\u4e0a\\u73ed\", \"\\u3002\"], \"upos\": [\"PRON\", \"NOUN\", \"AUX\", \"VERB\", \"PART\", \"PUNCT\", \"ADP\", \"VERB\", \"SCONJ\", \"VERB\", \"NOUN\", \"VERB\", \"PUNCT\", \"NOUN\", \"VERB\", \"ADV\", \"VERB\", \"VERB\", \"VERB\", \"NOUN\", \"PUNCT\", \"PUNCT\", \"NOUN\", \"SCONJ\", \"VERB\", \"NOUN\", \"PART\", \"VERB\", \"PUNCT\"], \"feats\": [{\"Person\": \"3\"}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [1, 3, 3, 0, 3, 3, 7, 9, 9, 3, 11, 9, 16, 14, 16, 16, 9, 16, 17, 18, 16, 27, 27, 27, 27, 26, 24, 9, 9], \"deprels\": [\"nmod\", \"nsubj:pass\", \"aux\", \"root\", \"discourse\", \"punct\", \"case\", \"csubj\", \"mark\", \"conj\", \"nsubj\", \"ccomp\", \"punct\", \"nmod:tmod\", \"csubj\", \"advmod\", \"parataxis\", \"xcomp\", \"xcomp\", \"obj\", \"punct\", \"punct\", \"nsubj\", \"mark\", \"advcl\", \"compound\", \"obj\", \"parataxis\", \"punct\"], \"sentence_length\": 29, \"is_projective\": true}",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s2"
+        },
+        {
+          "input": "{\"tokens\": [\"\\u9019\", \"\\u6b21\", \"\\u904a\\u884c\", \"\\u6700\\u5927\", \"\\u7684\", \"\\u7279\\u8272\", \"\\uff0c\", \"\\u5728\", \"\\u65bc\", \"\\u8d8a\\u4f86\\u8d8a\", \"\\u591a\", \"\\u5e74\\u8f15\", \"\\u4eba\", \"\\u4e0a\\u8857\", \"\\u904a\\u884c\", \"\\uff0c\", \"\\u800c\\u4e14\", \"\\u7576\\u4e2d\", \"\\u4e0d\\u4e4f\", \"\\u884c\\u52d5\", \"\\u6fc0\\u70c8\", \"\\u7684\", \"\\u8e81\", \"\\u5c11\\u5e74\", \"\\u3002\"], \"upos\": [\"DET\", \"NOUN\", \"NOUN\", \"ADJ\", \"SCONJ\", \"NOUN\", \"PUNCT\", \"VERB\", \"VERB\", \"ADV\", \"ADJ\", \"ADJ\", \"PART\", \"VERB\", \"VERB\", \"PUNCT\", \"SCONJ\", \"NOUN\", \"VERB\", \"NOUN\", \"ADJ\", \"SCONJ\", \"PART\", \"NOUN\", \"PUNCT\"], \"feats\": [{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {\"Polarity\": \"Neg\"}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [2, 0, 5, 5, 3, 7, 5, 0, 7, 12, 12, 12, 14, 14, 7, 18, 18, 18, 7, 20, 23, 20, 23, 18, 7], \"deprels\": [\"det\", \"clf\", \"nmod\", \"amod\", \"mark:rel\", \"nsubj\", \"punct\", \"root\", \"mark\", \"amod\", \"amod\", \"compound\", \"nsubj\", \"advcl\", \"ccomp\", \"punct\", \"mark\", \"obl\", \"parataxis\", \"nsubj\", \"acl:relcl\", \"mark:rel\", \"case\", \"obj\", \"punct\"], \"sentence_length\": 25, \"is_projective\": true}",
+          "metadata_language": "zh",
+          "metadata_treebank": "UD_Chinese-GSD",
+          "metadata_sentence_id": "train-s3"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_English-EWT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Al\", \"-\", \"Zaman\", \":\", \"American\", \"forces\", \"killed\", \"Shaikh\", \"Abdullah\", \"al\", \"-\", \"Ani\", \",\", \"the\", \"preacher\", \"at\", \"the\", \"mosque\", \"in\", \"the\", \"town\", \"of\", \"Qaim\", \",\", \"near\", \"the\", \"Syrian\", \"border\", \".\"], \"upos\": [\"PROPN\", \"PUNCT\", \"PROPN\", \"PUNCT\", \"ADJ\", \"NOUN\", \"VERB\", \"PROPN\", \"PROPN\", \"PROPN\", \"PUNCT\", \"PROPN\", \"PUNCT\", \"DET\", \"NOUN\", \"ADP\", \"DET\", \"NOUN\", \"ADP\", \"DET\", \"NOUN\", \"ADP\", \"PROPN\", \"PUNCT\", \"ADP\", \"DET\", \"ADJ\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Number\": \"Sing\"}, {}, {\"Number\": \"Sing\"}, {}, {\"Degree\": \"Pos\"}, {\"Number\": \"Plur\"}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\"}, {\"Number\": \"Sing\"}, {\"Number\": \"Sing\"}, {\"Number\": \"Sing\"}, {}, {\"Number\": \"Sing\"}, {}, {\"Definite\": \"Def\", \"PronType\": \"Art\"}, {\"Number\": \"Sing\"}, {}, {\"Definite\": \"Def\", \"PronType\": \"Art\"}, {\"Number\": \"Sing\"}, {}, {\"Definite\": \"Def\", \"PronType\": \"Art\"}, {\"Number\": \"Sing\"}, {}, {\"Number\": \"Sing\"}, {}, {}, {\"Definite\": \"Def\", \"PronType\": \"Art\"}, {\"Degree\": \"Pos\"}, {\"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [0, 2, 0, 6, 5, 6, 0, 6, 7, 7, 11, 7, 14, 14, 7, 17, 17, 14, 20, 20, 17, 22, 20, 27, 27, 27, 27, 20, 0], \"deprels\": [\"root\", \"punct\", \"flat\", \"punct\", \"amod\", \"nsubj\", \"parataxis\", \"obj\", \"flat\", \"flat\", \"punct\", \"flat\", \"punct\", \"det\", \"appos\", \"case\", \"det\", \"nmod\", \"case\", \"det\", \"nmod\", \"case\", \"nmod\", \"punct\", \"case\", \"det\", \"amod\", \"nmod\", \"punct\"], \"sentence_length\": 29, \"is_projective\": true}",
+          "metadata_language": "en",
+          "metadata_treebank": "UD_English-EWT",
+          "metadata_sentence_id": "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001"
+        },
+        {
+          "input": "{\"tokens\": [\"[\", \"This\", \"killing\", \"of\", \"a\", \"respected\", \"cleric\", \"will\", \"be\", \"causing\", \"us\", \"trouble\", \"for\", \"years\", \"to\", \"come\", \".\", \"]\"], \"upos\": [\"PUNCT\", \"DET\", \"NOUN\", \"ADP\", \"DET\", \"ADJ\", \"NOUN\", \"AUX\", \"AUX\", \"VERB\", \"PRON\", \"NOUN\", \"ADP\", \"NOUN\", \"PART\", \"VERB\", \"PUNCT\", \"PUNCT\"], \"feats\": [{}, {\"Number\": \"Sing\", \"PronType\": \"Dem\"}, {\"Number\": \"Sing\"}, {}, {\"Definite\": \"Ind\", \"PronType\": \"Art\"}, {\"Degree\": \"Pos\"}, {\"Number\": \"Sing\"}, {\"VerbForm\": \"Fin\"}, {\"VerbForm\": \"Inf\"}, {\"Tense\": \"Pres\", \"VerbForm\": \"Part\"}, {\"Case\": \"Acc\", \"Number\": \"Plur\", \"Person\": \"1\", \"PronType\": \"Prs\"}, {\"Number\": \"Sing\"}, {}, {\"Number\": \"Plur\"}, {}, {\"VerbForm\": \"Inf\"}, {}, {}]}",
+          "output": "{\"heads\": [9, 2, 9, 6, 6, 6, 2, 9, 9, 0, 9, 9, 13, 9, 15, 13, 9, 9], \"deprels\": [\"punct\", \"det\", \"nsubj\", \"case\", \"det\", \"amod\", \"nmod\", \"aux\", \"aux\", \"root\", \"iobj\", \"obj\", \"case\", \"obl\", \"mark\", \"acl\", \"punct\", \"punct\"], \"sentence_length\": 18, \"is_projective\": true}",
+          "metadata_language": "en",
+          "metadata_treebank": "UD_English-EWT",
+          "metadata_sentence_id": "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002"
+        },
+        {
+          "input": "{\"tokens\": [\"DPA\", \":\", \"Iraqi\", \"authorities\", \"announced\", \"that\", \"they\", \"had\", \"busted\", \"up\", \"3\", \"terrorist\", \"cells\", \"operating\", \"in\", \"Baghdad\", \".\"], \"upos\": [\"PROPN\", \"PUNCT\", \"ADJ\", \"NOUN\", \"VERB\", \"SCONJ\", \"PRON\", \"AUX\", \"VERB\", \"ADP\", \"NUM\", \"ADJ\", \"NOUN\", \"VERB\", \"ADP\", \"PROPN\", \"PUNCT\"], \"feats\": [{\"Number\": \"Sing\"}, {}, {\"Degree\": \"Pos\"}, {\"Number\": \"Plur\"}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\"}, {}, {\"Case\": \"Nom\", \"Number\": \"Plur\", \"Person\": \"3\", \"PronType\": \"Prs\"}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\"}, {\"Tense\": \"Past\", \"VerbForm\": \"Part\"}, {}, {\"NumForm\": \"Digit\", \"NumType\": \"Card\"}, {\"Degree\": \"Pos\"}, {\"Number\": \"Plur\"}, {\"VerbForm\": \"Ger\"}, {}, {\"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [0, 4, 3, 4, 0, 8, 8, 8, 4, 8, 12, 12, 8, 12, 15, 13, 0], \"deprels\": [\"root\", \"punct\", \"amod\", \"nsubj\", \"parataxis\", \"mark\", \"nsubj\", \"aux\", \"ccomp\", \"compound:prt\", \"nummod\", \"amod\", \"obj\", \"acl\", \"case\", \"obl\", \"punct\"], \"sentence_length\": 17, \"is_projective\": true}",
+          "metadata_language": "en",
+          "metadata_treebank": "UD_English-EWT",
+          "metadata_sentence_id": "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Finnish-TDT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"J\\u00e4\\u00e4ll\\u00e4\", \"k\\u00e4vely\", \"avaa\", \"aina\", \"hauskoja\", \"ja\", \"erikoisia\", \"n\\u00e4k\\u00f6kulmia\", \"kaupunkiin\", \".\"], \"upos\": [\"NOUN\", \"NOUN\", \"VERB\", \"ADV\", \"ADJ\", \"CCONJ\", \"ADJ\", \"NOUN\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Case\": \"Ade\", \"Number\": \"Sing\"}, {\"Case\": \"Nom\", \"Derivation\": \"U\", \"Number\": \"Sing\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\", \"Voice\": \"Act\"}, {}, {\"Case\": \"Par\", \"Degree\": \"Pos\", \"Number\": \"Plur\"}, {}, {\"Case\": \"Par\", \"Degree\": \"Pos\", \"Derivation\": \"Inen\", \"Number\": \"Plur\"}, {\"Case\": \"Par\", \"Number\": \"Plur\"}, {\"Case\": \"Ill\", \"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [1, 2, 0, 2, 7, 6, 4, 2, 7, 2], \"deprels\": [\"nmod\", \"nsubj\", \"root\", \"advmod\", \"amod\", \"cc\", \"conj\", \"obj\", \"nmod\", \"punct\"], \"sentence_length\": 10, \"is_projective\": true}",
+          "metadata_language": "fi",
+          "metadata_treebank": "UD_Finnish-TDT",
+          "metadata_sentence_id": "b101.2"
+        },
+        {
+          "input": "{\"tokens\": [\"V\\u00e4h\\u00e4n\", \"samanlainen\", \"tunne\", \"kuin\", \"silloin\", \",\", \"kun\", \"yst\\u00e4v\\u00e4mme\", \"vei\", \"meid\\u00e4t\", \"kerran\", \"yl\\u00f6s\", \"tuomiokirkon\", \"torniin\", \".\"], \"upos\": [\"ADV\", \"ADJ\", \"NOUN\", \"SCONJ\", \"ADV\", \"PUNCT\", \"SCONJ\", \"NOUN\", \"VERB\", \"PRON\", \"ADV\", \"ADV\", \"NOUN\", \"NOUN\", \"PUNCT\"], \"feats\": [{}, {\"Case\": \"Nom\", \"Degree\": \"Pos\", \"Derivation\": \"Lainen\", \"Number\": \"Sing\"}, {\"Case\": \"Nom\", \"Number\": \"Sing\"}, {}, {}, {}, {}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Number[psor]\": \"Plur\", \"Person[psor]\": \"1\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\", \"Voice\": \"Act\"}, {\"Case\": \"Acc\", \"Number\": \"Plur\", \"Person\": \"1\", \"PronType\": \"Prs\"}, {}, {}, {\"Case\": \"Gen\", \"Number\": \"Sing\"}, {\"Case\": \"Ill\", \"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [1, 2, 0, 4, 1, 8, 8, 8, 4, 8, 8, 13, 13, 8, 2], \"deprels\": [\"advmod\", \"amod\", \"root\", \"mark\", \"advcl\", \"punct\", \"mark\", \"nsubj\", \"advcl\", \"obj\", \"advmod\", \"advmod\", \"nmod:poss\", \"obl\", \"punct\"], \"sentence_length\": 15, \"is_projective\": true}",
+          "metadata_language": "fi",
+          "metadata_treebank": "UD_Finnish-TDT",
+          "metadata_sentence_id": "b101.3"
+        },
+        {
+          "input": "{\"tokens\": [\"Kuinka\", \"erilaiselta\", \"maailma\", \"sielt\\u00e4\", \"n\\u00e4yttik\\u00e4\\u00e4n\", \".\"], \"upos\": [\"ADV\", \"ADJ\", \"NOUN\", \"ADV\", \"VERB\", \"PUNCT\"], \"feats\": [{}, {\"Case\": \"Abl\", \"Degree\": \"Pos\", \"Derivation\": \"Lainen\", \"Number\": \"Sing\"}, {\"Case\": \"Nom\", \"Number\": \"Sing\"}, {}, {\"Clitic\": \"Kaan\", \"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\", \"Voice\": \"Act\"}, {}]}",
+          "output": "{\"heads\": [1, 4, 4, 4, 0, 4], \"deprels\": [\"advmod\", \"xcomp\", \"nsubj\", \"advmod\", \"root\", \"punct\"], \"sentence_length\": 6, \"is_projective\": true}",
+          "metadata_language": "fi",
+          "metadata_treebank": "UD_Finnish-TDT",
+          "metadata_sentence_id": "b101.4"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_French-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Les\", \"commotions\", \"c\\u00e9r\\u00e9brales\", \"sont\", \"devenu\", \"si\", \"courantes\", \"dans\", \"ce\", \"sport\", \"qu'\", \"on\", \"les\", \"consid\\u00e9re\", \"presque\", \"comme\", \"la\", \"routine\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"ADJ\", \"AUX\", \"VERB\", \"ADV\", \"ADJ\", \"ADP\", \"DET\", \"NOUN\", \"SCONJ\", \"PRON\", \"PRON\", \"VERB\", \"ADV\", \"ADP\", \"DET\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Def\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\", \"Typo\": \"Yes\", \"VerbForm\": \"Part\", \"Voice\": \"Act\"}, {}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Dem\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {\"Case\": \"Nom\", \"Emph\": \"No\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"Person\": \"3\", \"PronType\": \"Ind\"}, {\"Case\": \"Acc\", \"Emph\": \"No\", \"Number\": \"Plur\", \"Person\": \"3\", \"PronType\": \"Prs\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"Typo\": \"Yes\", \"VerbForm\": \"Fin\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [1, 4, 1, 4, 0, 6, 4, 9, 9, 6, 13, 13, 13, 5, 13, 17, 17, 13, 4], \"deprels\": [\"det\", \"nsubj\", \"amod\", \"aux:tense\", \"root\", \"advmod\", \"xcomp\", \"case\", \"det\", \"obl:mod\", \"mark\", \"nsubj\", \"obj\", \"ccomp\", \"advmod\", \"case\", \"det\", \"xcomp\", \"punct\"], \"sentence_length\": 19, \"is_projective\": true}",
+          "metadata_language": "fr",
+          "metadata_treebank": "UD_French-GSD",
+          "metadata_sentence_id": "fr-ud-train_00001"
+        },
+        {
+          "input": "{\"tokens\": [\"L'\", \"\\u0153uvre\", \"est\", \"situ\\u00e9e\", \"dans\", \"la\", \"galerie\", \"des\", \"de\", \"les\", \"batailles\", \",\", \"dans\", \"le\", \"ch\\u00e2teau\", \"de\", \"Versailles\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"AUX\", \"VERB\", \"ADP\", \"DET\", \"NOUN\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"PUNCT\", \"ADP\", \"DET\", \"NOUN\", \"ADP\", \"PROPN\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Def\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\", \"VerbForm\": \"Part\", \"Voice\": \"Pass\"}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {}, {\"Definite\": \"Def\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {}, {}]}",
+          "output": "{\"heads\": [1, 3, 3, 0, 6, 6, 3, 0, 9, 9, 6, 13, 13, 13, 3, 15, 13, 3], \"deprels\": [\"det\", \"nsubj\", \"cop\", \"root\", \"case\", \"det\", \"obl:arg\", \"_\", \"case\", \"det\", \"nmod\", \"punct\", \"case\", \"det\", \"obl:arg\", \"case\", \"nmod\", \"punct\"], \"sentence_length\": 18, \"is_projective\": true}",
+          "metadata_language": "fr",
+          "metadata_treebank": "UD_French-GSD",
+          "metadata_sentence_id": "fr-ud-train_00002"
+        },
+        {
+          "input": "{\"tokens\": [\"Le\", \"comportement\", \"de\", \"la\", \"Turquie\", \"vis-\\u00e0-vis\", \"du\", \"de\", \"le\", \"probl\\u00e8me\", \"palestinien\", \"a\", \"fait\", \"qu'\", \"elle\", \"n'\", \"est\", \"plus\", \"en\", \"odeur\", \"de\", \"saintet\\u00e9\", \"aupr\\u00e8s\", \"de\", \"la\", \"communaut\\u00e9\", \"juive\", \"en\", \"g\\u00e9n\\u00e9rale\", \",\", \"et\", \"am\\u00e9ricaine\", \"en\", \"particulier\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"ADP\", \"DET\", \"PROPN\", \"ADV\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"ADJ\", \"AUX\", \"VERB\", \"SCONJ\", \"PRON\", \"ADV\", \"AUX\", \"ADV\", \"ADP\", \"NOUN\", \"ADP\", \"NOUN\", \"ADV\", \"ADP\", \"DET\", \"NOUN\", \"ADJ\", \"ADP\", \"ADJ\", \"PUNCT\", \"CCONJ\", \"ADJ\", \"ADP\", \"ADJ\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\", \"VerbForm\": \"Part\", \"Voice\": \"Act\"}, {}, {\"Case\": \"Nom\", \"Emph\": \"No\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"Person\": \"3\", \"PronType\": \"Prs\"}, {\"Polarity\": \"Neg\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Polarity\": \"Neg\"}, {}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"ExtPos\": \"ADV\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"ExtPos\": \"ADV\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [1, 11, 4, 4, 1, 1, 0, 8, 8, 5, 8, 11, 0, 18, 18, 18, 18, 18, 18, 11, 20, 18, 18, 24, 24, 21, 24, 24, 26, 30, 30, 25, 30, 31, 11], \"deprels\": [\"det\", \"nsubj\", \"case\", \"det\", \"nmod\", \"advmod\", \"_\", \"case\", \"det\", \"obl:arg\", \"amod\", \"aux:tense\", \"root\", \"mark\", \"nsubj\", \"advmod\", \"cop\", \"advmod\", \"case\", \"ccomp\", \"case\", \"nmod\", \"advmod\", \"case\", \"det\", \"obl:arg\", \"amod\", \"advmod\", \"fixed\", \"punct\", \"cc\", \"conj\", \"advmod\", \"fixed\", \"punct\"], \"sentence_length\": 35, \"is_projective\": true}",
+          "metadata_language": "fr",
+          "metadata_treebank": "UD_French-GSD",
+          "metadata_sentence_id": "fr-ud-train_00003"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_German-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Sehr\", \"gute\", \"Beratung\", \",\", \"schnelle\", \"Behebung\", \"der\", \"Probleme\", \",\", \"so\", \"stelle\", \"ich\", \"mir\", \"Kundenservice\", \"vor\", \".\"], \"upos\": [\"ADV\", \"ADJ\", \"NOUN\", \"PUNCT\", \"ADJ\", \"NOUN\", \"DET\", \"NOUN\", \"PUNCT\", \"ADV\", \"VERB\", \"PRON\", \"PRON\", \"NOUN\", \"ADP\", \"PUNCT\"], \"feats\": [{}, {\"Case\": \"Nom\", \"Degree\": \"Pos\", \"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Case\": \"Nom\", \"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {\"Case\": \"Nom\", \"Degree\": \"Pos\", \"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Case\": \"Nom\", \"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Case\": \"Gen\", \"Definite\": \"Def\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Case\": \"Gen\", \"Gender\": \"Neut\", \"Number\": \"Plur\"}, {}, {}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"1\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Person\": \"1\", \"PronType\": \"Prs\"}, {\"Case\": \"Dat\", \"Number\": \"Sing\", \"Person\": \"1\", \"PronType\": \"Prs\", \"Reflex\": \"Yes\"}, {\"Case\": \"Acc\", \"Gender\": \"Neut\", \"Number\": \"Sing\"}, {}, {}]}",
+          "output": "{\"heads\": [1, 2, 0, 5, 5, 2, 7, 5, 10, 10, 2, 10, 10, 10, 10, 2], \"deprels\": [\"advmod\", \"amod\", \"root\", \"punct\", \"amod\", \"conj\", \"det\", \"nmod\", \"punct\", \"advmod\", \"parataxis\", \"nsubj\", \"obl:arg\", \"obj\", \"compound:prt\", \"punct\"], \"sentence_length\": 16, \"is_projective\": true}",
+          "metadata_language": "de",
+          "metadata_treebank": "UD_German-GSD",
+          "metadata_sentence_id": "train-s1"
+        },
+        {
+          "input": "{\"tokens\": [\"Die\", \"Kosten\", \"sind\", \"definitiv\", \"auch\", \"im\", \"in\", \"dem\", \"Rahmen\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"VERB\", \"ADJ\", \"ADV\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Case\": \"Nom\", \"Definite\": \"Def\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Case\": \"Nom\", \"Number\": \"Plur\"}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Degree\": \"Pos\"}, {}, {}, {}, {\"Case\": \"Dat\", \"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Case\": \"Dat\", \"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [1, 2, 0, 2, 2, 0, 7, 7, 2, 2], \"deprels\": [\"det\", \"nsubj:pass\", \"root\", \"advmod\", \"advmod\", \"_\", \"case\", \"det\", \"obl\", \"punct\"], \"sentence_length\": 10, \"is_projective\": true}",
+          "metadata_language": "de",
+          "metadata_treebank": "UD_German-GSD",
+          "metadata_sentence_id": "train-s2"
+        },
+        {
+          "input": "{\"tokens\": [\"Nette\", \"Gespr\\u00e4che\", \",\", \"klasse\", \"Ergebnis\"], \"upos\": [\"ADJ\", \"NOUN\", \"PUNCT\", \"ADJ\", \"NOUN\"], \"feats\": [{\"Case\": \"Nom\", \"Degree\": \"Pos\", \"Gender\": \"Neut\", \"Number\": \"Plur\"}, {\"Case\": \"Nom\", \"Gender\": \"Neut\", \"Number\": \"Plur\"}, {}, {\"Degree\": \"Pos\"}, {\"Case\": \"Nom\", \"Gender\": \"Neut\", \"Number\": \"Sing\"}]}",
+          "output": "{\"heads\": [1, 0, 4, 4, 1], \"deprels\": [\"amod\", \"root\", \"punct\", \"amod\", \"conj\"], \"sentence_length\": 5, \"is_projective\": true}",
+          "metadata_language": "de",
+          "metadata_treebank": "UD_German-GSD",
+          "metadata_sentence_id": "train-s3"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Indonesian-GSD",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Sembungan\", \"adalah\", \"sebuah\", \"desa\", \"yang\", \"terletak\", \"di\", \"kecamatan\", \"Kejajar\", \",\", \"kabupaten\", \"Wonosobo\", \",\", \"Jawa\", \"Tengah\", \",\", \"Indonesia\", \".\"], \"upos\": [\"PROPN\", \"AUX\", \"DET\", \"NOUN\", \"PRON\", \"VERB\", \"ADP\", \"NOUN\", \"PROPN\", \"PUNCT\", \"NOUN\", \"PROPN\", \"PUNCT\", \"PROPN\", \"PROPN\", \"PUNCT\", \"PROPN\", \"PUNCT\"], \"feats\": [{}, {}, {\"Definite\": \"Ind\", \"PronType\": \"Art\"}, {\"Number\": \"Sing\"}, {\"PronType\": \"Rel\"}, {\"Voice\": \"Pass\"}, {}, {\"Number\": \"Sing\"}, {}, {}, {\"Number\": \"Sing\"}, {}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [3, 3, 3, 0, 5, 3, 7, 5, 7, 10, 7, 10, 13, 10, 13, 16, 13, 3], \"deprels\": [\"nsubj\", \"cop\", \"det\", \"root\", \"nsubj:pass\", \"acl:relcl\", \"case\", \"obl\", \"nmod\", \"punct\", \"appos\", \"nmod\", \"punct\", \"appos\", \"amod\", \"punct\", \"appos\", \"punct\"], \"sentence_length\": 18, \"is_projective\": true}",
+          "metadata_language": "id",
+          "metadata_treebank": "UD_Indonesian-GSD",
+          "metadata_sentence_id": "train-s1"
+        },
+        {
+          "input": "{\"tokens\": [\"Sebuah\", \"serangan\", \"pengayauan\", \"biasanya\", \"terjadi\", \"di\", \"ladang\", \"atau\", \"dengan\", \"membakar\", \"sebuah\", \"rumah\", \"dan\", \"memenggal\", \"semua\", \"penghuninya\", \"penghuni\", \"nya\", \"ketika\", \"mereka\", \"melarikan\", \"diri\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"NOUN\", \"ADV\", \"VERB\", \"ADP\", \"NOUN\", \"CCONJ\", \"SCONJ\", \"VERB\", \"DET\", \"NOUN\", \"CCONJ\", \"VERB\", \"DET\", \"_\", \"NOUN\", \"PRON\", \"SCONJ\", \"PRON\", \"VERB\", \"PRON\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Ind\", \"PronType\": \"Art\"}, {\"Number\": \"Sing\"}, {}, {}, {\"Voice\": \"Pass\"}, {}, {\"Number\": \"Sing\"}, {}, {}, {\"Voice\": \"Act\"}, {\"Definite\": \"Ind\", \"PronType\": \"Art\"}, {\"Number\": \"Sing\"}, {}, {}, {\"PronType\": \"Tot\"}, {}, {\"Number\": \"Sing\"}, {\"Number\": \"Sing\", \"Person\": \"3\", \"PronType\": \"Prs\"}, {}, {\"Number\": \"Plur\", \"Person\": \"3\", \"PronType\": \"Prs\"}, {\"Voice\": \"Act\"}, {\"PronType\": \"Prs\", \"Reflex\": \"Yes\"}, {}]}",
+          "output": "{\"heads\": [1, 4, 1, 4, 0, 6, 4, 6, 9, 6, 11, 9, 13, 9, 15, 0, 13, 15, 19, 19, 13, 19, 4], \"deprels\": [\"det\", \"nsubj\", \"compound\", \"advmod\", \"root\", \"case\", \"obl\", \"cc\", \"mark\", \"acl\", \"det\", \"obj\", \"cc\", \"conj\", \"det\", \"_\", \"obj\", \"nmod:poss\", \"mark\", \"nsubj\", \"advcl\", \"obj\", \"punct\"], \"sentence_length\": 23, \"is_projective\": true}",
+          "metadata_language": "id",
+          "metadata_treebank": "UD_Indonesian-GSD",
+          "metadata_sentence_id": "train-s2"
+        },
+        {
+          "input": "{\"tokens\": [\"Perkembangan\", \"ini\", \"diikuti\", \"oleh\", \"helm\", \"Brodie\", \"yang\", \"dipakai\", \"tentara\", \"Imperium\", \"Britania\", \"dan\", \"AS\", \",\", \"dan\", \"pada\", \"tahun\", \"1916\", \"oleh\", \"Stahlhelm\", \"Jerman\", \"dengan\", \"perbaikan\", \"desain\", \"yang\", \"masih\", \"dipakai\", \"sampai\", \"sekarang\", \".\"], \"upos\": [\"NOUN\", \"DET\", \"VERB\", \"ADP\", \"NOUN\", \"PROPN\", \"PRON\", \"VERB\", \"NOUN\", \"PROPN\", \"PROPN\", \"CCONJ\", \"PROPN\", \"PUNCT\", \"CCONJ\", \"ADP\", \"NOUN\", \"NUM\", \"ADP\", \"PROPN\", \"PROPN\", \"ADP\", \"NOUN\", \"NOUN\", \"PRON\", \"ADV\", \"VERB\", \"ADP\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Number\": \"Sing\"}, {\"PronType\": \"Dem\"}, {\"Voice\": \"Pass\"}, {}, {}, {}, {\"PronType\": \"Rel\"}, {\"Voice\": \"Pass\"}, {\"Number\": \"Sing\"}, {}, {}, {}, {}, {}, {}, {}, {\"Number\": \"Sing\"}, {\"NumType\": \"Card\"}, {}, {}, {}, {}, {\"Number\": \"Sing\"}, {\"Number\": \"Sing\"}, {\"PronType\": \"Rel\"}, {}, {\"Voice\": \"Pass\"}, {}, {}, {}]}",
+          "output": "{\"heads\": [2, 0, 0, 4, 2, 4, 7, 4, 7, 8, 9, 12, 10, 14, 7, 16, 19, 16, 19, 7, 19, 22, 19, 22, 26, 26, 23, 28, 26, 2], \"deprels\": [\"nsubj:pass\", \"det\", \"root\", \"case\", \"obl\", \"nmod\", \"nsubj:pass\", \"acl:relcl\", \"obl\", \"nmod\", \"flat:name\", \"cc\", \"conj\", \"punct\", \"cc\", \"case\", \"nmod:tmod\", \"nummod\", \"case\", \"obl\", \"flat:name\", \"case\", \"nmod\", \"compound\", \"nsubj:pass\", \"advmod\", \"acl:relcl\", \"case\", \"obl\", \"punct\"], \"sentence_length\": 30, \"is_projective\": true}",
+          "metadata_language": "id",
+          "metadata_treebank": "UD_Indonesian-GSD",
+          "metadata_sentence_id": "train-s3"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Italian-ISDT",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Gas\", \"dalla\", \"da\", \"la\", \"statua\", \".\"], \"upos\": [\"NOUN\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"PUNCT\"], \"feats\": [{\"Gender\": \"Masc\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}]}",
+          "output": "{\"heads\": [0, 0, 3, 3, 0, 0], \"deprels\": [\"root\", \"_\", \"case\", \"det\", \"nmod\", \"punct\"], \"sentence_length\": 6, \"is_projective\": true}",
+          "metadata_language": "it",
+          "metadata_treebank": "UD_Italian-ISDT",
+          "metadata_sentence_id": "isst_tanl-2"
+        },
+        {
+          "input": "{\"tokens\": [\"Inconsueto\", \"allarme\", \"alla\", \"a\", \"la\", \"Tate\", \"Gallery\", \":\"], \"upos\": [\"ADJ\", \"NOUN\", \"_\", \"ADP\", \"DET\", \"PROPN\", \"PROPN\", \"PUNCT\"], \"feats\": [{\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {}, {}, {}]}",
+          "output": "{\"heads\": [1, 0, 0, 4, 4, 1, 4, 1], \"deprels\": [\"amod\", \"root\", \"_\", \"case\", \"det\", \"nmod\", \"flat:name\", \"punct\"], \"sentence_length\": 8, \"is_projective\": true}",
+          "metadata_language": "it",
+          "metadata_treebank": "UD_Italian-ISDT",
+          "metadata_sentence_id": "isst_tanl-5"
+        },
+        {
+          "input": "{\"tokens\": [\"una\", \"sala\", \"ha\", \"dovuto\", \"essere\", \"sgomberata\", \"per\", \"una\", \"fuga\", \"di\", \"gas\", \"tossico\", \"da\", \"una\", \"scultura\", \"moderna\", \"in\", \"vetro\", \"che\", \"simboleggia\", \"\\\"\", \"i\", \"pericoli\", \"della\", \"di\", \"la\", \"vita\", \"\\\"\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"AUX\", \"AUX\", \"AUX\", \"VERB\", \"ADP\", \"DET\", \"NOUN\", \"ADP\", \"NOUN\", \"ADJ\", \"ADP\", \"DET\", \"NOUN\", \"ADJ\", \"ADP\", \"NOUN\", \"PRON\", \"VERB\", \"PUNCT\", \"DET\", \"NOUN\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"PUNCT\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Ind\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\", \"Tense\": \"Past\", \"VerbForm\": \"Part\"}, {\"VerbForm\": \"Inf\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\", \"Tense\": \"Past\", \"VerbForm\": \"Part\"}, {}, {\"Definite\": \"Ind\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {\"Gender\": \"Masc\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {\"Definite\": \"Ind\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"PronType\": \"Rel\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Sing\"}, {}, {}]}",
+          "output": "{\"heads\": [1, 5, 5, 5, 5, 0, 8, 8, 5, 10, 8, 10, 14, 14, 8, 14, 17, 14, 19, 14, 22, 22, 19, 0, 25, 25, 22, 22, 5], \"deprels\": [\"det\", \"nsubj:pass\", \"aux\", \"aux\", \"aux:pass\", \"root\", \"case\", \"det\", \"obl\", \"case\", \"nmod\", \"amod\", \"case\", \"det\", \"nmod\", \"amod\", \"case\", \"nmod\", \"nsubj\", \"acl:relcl\", \"punct\", \"det\", \"obj\", \"_\", \"case\", \"det\", \"nmod\", \"punct\", \"punct\"], \"sentence_length\": 29, \"is_projective\": true}",
+          "metadata_language": "it",
+          "metadata_treebank": "UD_Italian-ISDT",
+          "metadata_sentence_id": "isst_tanl-6"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Spanish-AnCora",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"Las\", \"reservas\", \"de\", \"oro\", \"y\", \"divisas\", \"de\", \"Rusia\", \"subieron\", \"800\", \"millones\", \"de\", \"d\\u00f3lares\", \"y\", \"el\", \"26\", \"de\", \"mayo\", \"equival\\u00edan\", \"a\", \"19.100\", \"millones\", \"de\", \"d\\u00f3lares\", \",\", \"inform\\u00f3\", \"hoy\", \"un\", \"comunicado\", \"del\", \"de\", \"el\", \"Banco\", \"Central\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"ADP\", \"NOUN\", \"CCONJ\", \"NOUN\", \"ADP\", \"PROPN\", \"VERB\", \"NUM\", \"NOUN\", \"ADP\", \"NOUN\", \"CCONJ\", \"DET\", \"NUM\", \"ADP\", \"NOUN\", \"VERB\", \"ADP\", \"NUM\", \"NOUN\", \"ADP\", \"NOUN\", \"PUNCT\", \"VERB\", \"ADV\", \"DET\", \"NOUN\", \"_\", \"ADP\", \"DET\", \"PROPN\", \"PROPN\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\"}, {\"NumForm\": \"Digit\", \"NumType\": \"Card\"}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"NumForm\": \"Digit\", \"NumType\": \"Card\"}, {}, {}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Imp\", \"VerbForm\": \"Fin\"}, {}, {\"NumForm\": \"Digit\", \"NumType\": \"Card\"}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {\"PunctType\": \"Comm\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Past\", \"VerbForm\": \"Fin\"}, {}, {\"Definite\": \"Ind\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {}, {}, {\"PunctType\": \"Peri\"}]}",
+          "output": "{\"heads\": [1, 8, 3, 1, 5, 3, 7, 1, 25, 10, 8, 12, 10, 18, 15, 18, 17, 15, 8, 21, 21, 18, 23, 21, 8, 0, 25, 28, 25, 0, 31, 31, 28, 31, 25], \"deprels\": [\"det\", \"nsubj\", \"case\", \"nmod\", \"cc\", \"conj\", \"case\", \"nmod\", \"ccomp\", \"nummod\", \"obj\", \"case\", \"nmod\", \"cc\", \"det\", \"obl\", \"case\", \"nmod\", \"conj\", \"case\", \"nummod\", \"obl:arg\", \"case\", \"nmod\", \"punct\", \"root\", \"advmod\", \"det\", \"nsubj\", \"_\", \"case\", \"det\", \"nmod\", \"flat\", \"punct\"], \"sentence_length\": 35, \"is_projective\": true}",
+          "metadata_language": "es",
+          "metadata_treebank": "UD_Spanish-AnCora",
+          "metadata_sentence_id": "3LB-CAST-104_c-1-s1"
+        },
+        {
+          "input": "{\"tokens\": [\"Seg\\u00fan\", \"el\", \"informe\", \",\", \"el\", \"19\", \"de\", \"mayo\", \"las\", \"reservas\", \"de\", \"oro\", \"y\", \"divisas\", \"del\", \"de\", \"el\", \"Banco\", \"Central\", \"eran\", \"de\", \"18.300\", \"millones\", \"de\", \"d\\u00f3lares\", \".\"], \"upos\": [\"ADP\", \"DET\", \"NOUN\", \"PUNCT\", \"DET\", \"NUM\", \"ADP\", \"NOUN\", \"DET\", \"NOUN\", \"ADP\", \"NOUN\", \"CCONJ\", \"NOUN\", \"_\", \"ADP\", \"DET\", \"PROPN\", \"PROPN\", \"AUX\", \"ADP\", \"NUM\", \"NOUN\", \"ADP\", \"NOUN\", \"PUNCT\"], \"feats\": [{}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"PunctType\": \"Comm\"}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"NumForm\": \"Digit\", \"NumType\": \"Card\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Fem\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {}, {}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Imp\", \"VerbForm\": \"Fin\"}, {}, {\"NumForm\": \"Digit\", \"NumType\": \"Card\"}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {\"PunctType\": \"Peri\"}]}",
+          "output": "{\"heads\": [2, 2, 21, 2, 5, 21, 7, 5, 9, 21, 11, 9, 13, 9, 0, 16, 16, 9, 16, 21, 21, 21, 0, 23, 21, 21], \"deprels\": [\"case\", \"det\", \"obl\", \"punct\", \"det\", \"obl\", \"case\", \"nmod\", \"det\", \"nsubj\", \"case\", \"nmod\", \"cc\", \"conj\", \"_\", \"case\", \"det\", \"nmod\", \"flat\", \"cop\", \"case\", \"nummod\", \"root\", \"case\", \"nmod\", \"punct\"], \"sentence_length\": 26, \"is_projective\": true}",
+          "metadata_language": "es",
+          "metadata_treebank": "UD_Spanish-AnCora",
+          "metadata_sentence_id": "3LB-CAST-104_c-1-s2"
+        },
+        {
+          "input": "{\"tokens\": [\"Los\", \"activos\", \"en\", \"divisas\", \"en\", \"poder\", \"del\", \"de\", \"el\", \"Banco\", \"Central\", \"y\", \"el\", \"Ministerio\", \"de\", \"Finanzas\", \"se\", \"calculan\", \"en\", \"d\\u00f3lares\", \"estadounidenses\", \"y\", \"su\", \"valor\", \"depende\", \"del\", \"de\", \"el\", \"cambio\", \"oficial\", \"rublo-d\\u00f3lar\", \"que\", \"establece\", \"el\", \"Banco\", \"Central\", \".\"], \"upos\": [\"DET\", \"NOUN\", \"ADP\", \"NOUN\", \"ADP\", \"NOUN\", \"_\", \"ADP\", \"DET\", \"PROPN\", \"PROPN\", \"CCONJ\", \"DET\", \"PROPN\", \"ADP\", \"PROPN\", \"PRON\", \"VERB\", \"ADP\", \"NOUN\", \"ADJ\", \"CCONJ\", \"DET\", \"NOUN\", \"VERB\", \"_\", \"ADP\", \"DET\", \"NOUN\", \"ADJ\", \"NOUN\", \"PRON\", \"VERB\", \"DET\", \"PROPN\", \"PROPN\", \"PUNCT\"], \"feats\": [{\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Plur\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Fem\", \"Number\": \"Plur\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {}, {}, {}, {\"Case\": \"Acc\", \"Person\": \"3\", \"PrepCase\": \"Npr\", \"PronType\": \"Prs\", \"Reflex\": \"Yes\"}, {\"Mood\": \"Ind\", \"Number\": \"Plur\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {}, {\"Gender\": \"Masc\", \"Number\": \"Plur\"}, {\"Number\": \"Plur\"}, {}, {\"Number\": \"Sing\", \"Person\": \"3\", \"Poss\": \"Yes\", \"PronType\": \"Prs\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {}, {}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"Number\": \"Sing\"}, {\"Gender\": \"Masc\", \"Number\": \"Sing\"}, {\"PronType\": \"Rel\"}, {\"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"3\", \"Tense\": \"Pres\", \"VerbForm\": \"Fin\"}, {\"Definite\": \"Def\", \"Gender\": \"Masc\", \"Number\": \"Sing\", \"PronType\": \"Art\"}, {}, {}, {\"PunctType\": \"Peri\"}]}",
+          "output": "{\"heads\": [1, 16, 3, 1, 5, 1, 0, 8, 8, 5, 8, 12, 12, 8, 14, 12, 16, 0, 18, 16, 18, 23, 22, 23, 16, 0, 26, 26, 23, 26, 26, 30, 26, 32, 30, 32, 16], \"deprels\": [\"det\", \"nsubj\", \"case\", \"nmod\", \"case\", \"nmod\", \"_\", \"case\", \"det\", \"nmod\", \"flat\", \"cc\", \"det\", \"conj\", \"case\", \"flat\", \"expl:pass\", \"root\", \"case\", \"obl\", \"amod\", \"cc\", \"det\", \"nsubj\", \"conj\", \"_\", \"case\", \"det\", \"obl:arg\", \"amod\", \"appos\", \"obj\", \"acl:relcl\", \"det\", \"nsubj\", \"flat\", \"punct\"], \"sentence_length\": 37, \"is_projective\": true}",
+          "metadata_language": "es",
+          "metadata_treebank": "UD_Spanish-AnCora",
+          "metadata_sentence_id": "3LB-CAST-104_c-1-s3"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Turkish-IMST",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"\\u015eimdi\", \"hi\\u00e7bir\", \"\\u015feye\", \"yaramad\\u0131klar\\u0131n\\u0131\", \"d\\u00fc\\u015f\\u00fcnsem\", \"de\", \",\", \"ya\\u015fayabilmek\", \"i\\u00e7in\", \"yazmak\", \"!\", \"B\\u00f6ylece\", \",\", \"o\", \"beklemekle\", \",\", \"aramakla\", \",\", \"b\\u00fct\\u00fcn\", \"bu\", \"zaman\", \"par\\u00e7alar\\u0131n\\u0131\", \"dolduracak\", \"olan\", \"bo\\u015flukla\", \"ve\", \"s\\u0131k\\u0131nt\\u0131yla\", \"dolu\", \"ya\\u015fam\", \"\\u00e7izgimi\", \"belirledim\", \"san\\u0131yorum\", \".\"], \"upos\": [\"ADV\", \"DET\", \"NOUN\", \"VERB\", \"VERB\", \"CCONJ\", \"PUNCT\", \"VERB\", \"ADP\", \"VERB\", \"PUNCT\", \"ADV\", \"PUNCT\", \"PRON\", \"VERB\", \"PUNCT\", \"VERB\", \"PUNCT\", \"ADJ\", \"PRON\", \"NOUN\", \"NOUN\", \"VERB\", \"VERB\", \"NOUN\", \"CCONJ\", \"NOUN\", \"ADJ\", \"NOUN\", \"NOUN\", \"VERB\", \"VERB\", \"PUNCT\"], \"feats\": [{}, {\"PronType\": \"Neg\"}, {\"Case\": \"Dat\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Aspect\": \"Perf\", \"Case\": \"Acc\", \"Mood\": \"Ind\", \"Number[psor]\": \"Plur\", \"Person[psor]\": \"3\", \"Polarity\": \"Neg\", \"Tense\": \"Past\", \"VerbForm\": \"Part\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Des\", \"Number\": \"Sing\", \"Person\": \"1\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\"}, {}, {}, {\"Aspect\": \"Perf\", \"Case\": \"Nom\", \"Mood\": \"Pot\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {}, {\"Aspect\": \"Perf\", \"Case\": \"Nom\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {}, {}, {}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Person\": \"3\", \"PronType\": \"Prs\"}, {\"Aspect\": \"Perf\", \"Case\": \"Ins\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {}, {\"Aspect\": \"Perf\", \"Case\": \"Ins\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {}, {}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Person\": \"3\", \"PronType\": \"Dem\"}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Case\": \"Acc\", \"Number\": \"Plur\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"3\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Fut\", \"VerbForm\": \"Part\", \"Voice\": \"Cau\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Part\"}, {\"Case\": \"Ins\", \"Number\": \"Sing\", \"Person\": \"3\"}, {}, {\"Case\": \"Ins\", \"Number\": \"Sing\", \"Person\": \"3\"}, {}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Case\": \"Acc\", \"Number\": \"Sing\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"1\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"1\", \"Polarity\": \"Pos\", \"Tense\": \"Past\"}, {\"Aspect\": \"Prog\", \"Mood\": \"Ind\", \"Number\": \"Sing\", \"Person\": \"1\", \"Polarity\": \"Pos\", \"Polite\": \"Infm\", \"Tense\": \"Pres\"}, {}]}",
+          "output": "{\"heads\": [4, 4, 1, 1, 9, 4, 4, 9, 7, 31, 9, 30, 30, 29, 22, 16, 14, 16, 21, 21, 21, 22, 23, 29, 27, 26, 24, 29, 29, 30, 31, 0, 31], \"deprels\": [\"advmod\", \"ccomp\", \"compound\", \"compound\", \"nmod\", \"mark\", \"punct\", \"nmod\", \"case\", \"parataxis\", \"punct\", \"advmod\", \"punct\", \"det\", \"advcl\", \"punct\", \"conj\", \"punct\", \"amod\", \"det\", \"nmod:poss\", \"obj\", \"acl\", \"acl\", \"obl\", \"cc\", \"conj\", \"amod\", \"nmod:poss\", \"obj\", \"ccomp\", \"root\", \"punct\"], \"sentence_length\": 33, \"is_projective\": true}",
+          "metadata_language": "tr",
+          "metadata_treebank": "UD_Turkish-IMST",
+          "metadata_sentence_id": "00006231_1"
+        },
+        {
+          "input": "{\"tokens\": [\"Kendine\", \"d\\u00f6nmek\", \"isteyen\", \"bir\", \"insan\\u0131n\", \"gidebilece\\u011fi\", \"neresi\", \"vard\\u0131r\", \"ki\", \"?\"], \"upos\": [\"PRON\", \"VERB\", \"VERB\", \"DET\", \"NOUN\", \"VERB\", \"PRON\", \"VERB\", \"CCONJ\", \"PUNCT\"], \"feats\": [{\"Case\": \"Dat\", \"Number\": \"Sing\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"3\", \"PronType\": \"Prs\", \"Reflex\": \"Yes\"}, {\"Aspect\": \"Perf\", \"Case\": \"Nom\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Part\"}, {\"PronType\": \"Ind\"}, {\"Case\": \"Gen\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Aspect\": \"Perf\", \"Case\": \"Nom\", \"Mood\": \"Pot\", \"Number[psor]\": \"Sing\", \"Person[psor]\": \"3\", \"Polarity\": \"Pos\", \"Tense\": \"Fut\", \"VerbForm\": \"Part\"}, {\"Case\": \"Nom\", \"Number\": \"Sing\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"3\", \"PronType\": \"Int\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Imp\", \"Number\": \"Sing\", \"Person\": \"2\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"Voice\": \"Cau\"}, {}, {}]}",
+          "output": "{\"heads\": [1, 2, 4, 4, 5, 6, 7, 0, 7, 7], \"deprels\": [\"obl\", \"obj\", \"acl\", \"det\", \"nsubj\", \"acl\", \"obj\", \"root\", \"advmod:emph\", \"punct\"], \"sentence_length\": 10, \"is_projective\": true}",
+          "metadata_language": "tr",
+          "metadata_treebank": "UD_Turkish-IMST",
+          "metadata_sentence_id": "00006231_2"
+        },
+        {
+          "input": "{\"tokens\": [\"Kendi\", \"i\\u00e7inde\", \"ta\\u015f\\u0131d\\u0131\\u011f\\u0131\", \"bo\\u015flukta\", \"derinle\\u015fmekten\", \",\", \"o\", \"bo\\u015flu\\u011fun\", \"s\\u0131k\\u0131nt\\u0131s\\u0131n\\u0131\", \",\", \"hi\\u00e7\", \"olan\", \"hi\\u00e7i\", \"duyumsamaktan\", \"ba\\u015fka\", \".\"], \"upos\": [\"PRON\", \"ADJ\", \"VERB\", \"NOUN\", \"VERB\", \"PUNCT\", \"DET\", \"NOUN\", \"NOUN\", \"PUNCT\", \"ADV\", \"VERB\", \"NOUN\", \"VERB\", \"ADJ\", \"PUNCT\"], \"feats\": [{\"Case\": \"Nom\", \"Number\": \"Sing\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"3\", \"PronType\": \"Prs\", \"Reflex\": \"Yes\"}, {\"Case\": \"Loc\", \"Number\": \"Sing\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"3\"}, {\"Aspect\": \"Perf\", \"Mood\": \"Ind\", \"Number[psor]\": \"Sing\", \"Person[psor]\": \"3\", \"Polarity\": \"Pos\", \"Tense\": \"Past\", \"VerbForm\": \"Part\"}, {\"Case\": \"Loc\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Aspect\": \"Perf\", \"Case\": \"Abl\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {}, {\"PronType\": \"Dem\"}, {\"Case\": \"Gen\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Case\": \"Acc\", \"Number\": \"Sing\", \"Number[psor]\": \"Sing\", \"Person\": \"3\", \"Person[psor]\": \"3\"}, {}, {}, {\"Aspect\": \"Perf\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Part\"}, {\"Case\": \"Acc\", \"Number\": \"Sing\", \"Person\": \"3\"}, {\"Aspect\": \"Perf\", \"Case\": \"Abl\", \"Mood\": \"Ind\", \"Polarity\": \"Pos\", \"Tense\": \"Pres\", \"VerbForm\": \"Vnoun\"}, {}, {}]}",
+          "output": "{\"heads\": [1, 2, 3, 4, 14, 8, 7, 8, 12, 8, 11, 12, 13, 4, 0, 14], \"deprels\": [\"nmod:poss\", \"amod\", \"acl\", \"obl\", \"advcl\", \"punct\", \"det\", \"nmod:poss\", \"parataxis\", \"punct\", \"advmod\", \"acl\", \"obj\", \"conj\", \"root\", \"punct\"], \"sentence_length\": 16, \"is_projective\": true}",
+          "metadata_language": "tr",
+          "metadata_treebank": "UD_Turkish-IMST",
+          "metadata_sentence_id": "00006231_3"
+        }
+      ]
+    },
+    {
+      "dataset": "UD_Vietnamese-VTB",
+      "examples": [
+        {
+          "input": "{\"tokens\": [\"T\\u00f4i\", \"nh\\u1edb\", \"l\\u1eddi\", \"anh\", \"ch\\u1ee7 t\\u1ecbch\", \"x\\u00e3\", \"B\\u00f9i V\\u0103n Luy\\u1ebfn\", \"nh\\u1eafc\", \"\\u0111i\", \"nh\\u1eafc\", \"l\\u1ea1i\", \":\", \"\\\"\", \"Coi b\\u1ed9\", \"nh\\u1ecf\", \"nh\\u01b0ng\", \"quan tr\\u1ecdng\", \"l\\u1eafm\", \"!\"], \"upos\": [\"PRON\", \"VERB\", \"NOUN\", \"NOUN\", \"NOUN\", \"NOUN\", \"PROPN\", \"VERB\", \"ADV\", \"VERB\", \"ADV\", \"PUNCT\", \"PUNCT\", \"ADV\", \"ADJ\", \"SCONJ\", \"ADJ\", \"PART\", \"PUNCT\"], \"feats\": [{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [1, 0, 1, 4, 7, 4, 4, 2, 7, 7, 7, 14, 14, 14, 1, 16, 14, 16, 14], \"deprels\": [\"nsubj\", \"root\", \"obj\", \"clf:det\", \"nsubj\", \"nmod\", \"appos\", \"acl\", \"flat:redup\", \"flat:redup\", \"flat:redup\", \"punct\", \"punct\", \"advmod\", \"parataxis\", \"mark\", \"conj\", \"advmod\", \"punct\"], \"sentence_length\": 19, \"is_projective\": true}",
+          "metadata_language": "vi",
+          "metadata_treebank": "UD_Vietnamese-VTB",
+          "metadata_sentence_id": "train-s1"
+        },
+        {
+          "input": "{\"tokens\": [\"Hi\\u1ec7n nay\", \"x\\u00e3\", \"c\\u00f3\", \"68\", \"t\\u1ed5\", \"nh\\u00e2n d\\u00e2n\", \",\", \"m\\u1ed7i\", \"t\\u1ed5\", \"ph\\u1ee5 tr\\u00e1ch\", \"40\", \"gia \\u0111\\u00ecnh\", \".\"], \"upos\": [\"NOUN\", \"NOUN\", \"VERB\", \"NUM\", \"NOUN\", \"NOUN\", \"PUNCT\", \"NUM\", \"NOUN\", \"VERB\", \"NUM\", \"NOUN\", \"PUNCT\"], \"feats\": [{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [2, 2, 0, 4, 2, 4, 2, 8, 9, 2, 11, 9, 2], \"deprels\": [\"obl:tmod\", \"nsubj\", \"root\", \"nummod\", \"obj\", \"nmod\", \"punct\", \"nummod\", \"nsubj\", \"parataxis\", \"nummod\", \"obj\", \"punct\"], \"sentence_length\": 13, \"is_projective\": true}",
+          "metadata_language": "vi",
+          "metadata_treebank": "UD_Vietnamese-VTB",
+          "metadata_sentence_id": "train-s2"
+        },
+        {
+          "input": "{\"tokens\": [\"Ch\\u1ee7 tr\\u01b0\\u01a1ng\", \"t\\u1ed1t\", \"nh\\u01b0ng\", \"d\\u00e2n\", \"kh\\u00f4ng\", \"hi\\u1ec3u\", \",\", \"kh\\u00f4ng\", \"h\\u01b0\\u1edfng \\u1ee9ng\", \"th\\u00ec\", \"c\\u0169ng\", \"ch\\u1ecbu thua\", \"!\"], \"upos\": [\"NOUN\", \"ADJ\", \"SCONJ\", \"NOUN\", \"ADV\", \"VERB\", \"PUNCT\", \"ADV\", \"VERB\", \"SCONJ\", \"ADV\", \"VERB\", \"PUNCT\"], \"feats\": [{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}]}",
+          "output": "{\"heads\": [1, 0, 5, 5, 5, 1, 8, 8, 5, 11, 11, 8, 1], \"deprels\": [\"nsubj\", \"root\", \"mark\", \"nsubj\", \"advmod:neg\", \"conj\", \"punct\", \"advmod:neg\", \"conj\", \"mark\", \"advmod\", \"conj\", \"punct\"], \"sentence_length\": 13, \"is_projective\": true}",
+          "metadata_language": "vi",
+          "metadata_treebank": "UD_Vietnamese-VTB",
+          "metadata_sentence_id": "train-s3"
+        }
+      ]
+    }
+  ]
+}

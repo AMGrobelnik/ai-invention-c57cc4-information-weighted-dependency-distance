@@ -1,0 +1,6 @@
+# sent_id = es-1
+# text = Sentence 1
+1	El	el	DET	ART	_	2	det	_	_
+2	gato	gato	NOUN	NN	_	3	nsubj	_	_
+3	corre	correr	VERB	VB	_	0	root	_	_
+

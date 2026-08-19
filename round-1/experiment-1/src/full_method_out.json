@@ -1,0 +1,37 @@
+{
+  "datasets": [
+    {
+      "dataset": "UD_treebanks_pilot",
+      "examples": [
+        {
+          "input": "Compute RDD and IWDD for language: en",
+          "output": "RDD: 1.0000, IWDD: 1.5729",
+          "metadata_language": "en",
+          "predict_rdd": "1.0",
+          "predict_iwdd": "1.5728922848895799"
+        },
+        {
+          "input": "Compute RDD and IWDD for language: de",
+          "output": "RDD: 1.0000, IWDD: 1.2425",
+          "metadata_language": "de",
+          "predict_rdd": "1.0",
+          "predict_iwdd": "1.2424533248940002"
+        },
+        {
+          "input": "Compute RDD and IWDD for language: tr",
+          "output": "RDD: 1.5000, IWDD: 1.6479",
+          "metadata_language": "tr",
+          "predict_rdd": "1.5",
+          "predict_iwdd": "1.6479184330021646"
+        },
+        {
+          "input": "Compute RDD and IWDD for language: es",
+          "output": "RDD: 1.0000, IWDD: 1.2425",
+          "metadata_language": "es",
+          "predict_rdd": "1.0",
+          "predict_iwdd": "1.2424533248940002"
+        }
+      ]
+    }
+  ]
+}
