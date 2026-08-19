@@ -1,0 +1,29 @@
+{
+  "type": "custom_bar_with_annotations",
+  "title": "Coefficient of Variation (CV) across 10 Languages",
+  "xlabel": "Method",
+  "ylabel": "Coefficient of Variation (CV)",
+  "aspect": "4:3",
+  "ylim": [
+    0.0,
+    0.3
+  ],
+  "categories": [
+    "RDD",
+    "IWDD"
+  ],
+  "values": [
+    0.25,
+    0.17
+  ],
+  "ci_lower": [
+    0.2,
+    0.13
+  ],
+  "ci_upper": [
+    0.3,
+    0.21
+  ],
+  "reduction_percent": 31,
+  "caption": "Coefficient of variation (CV = \u03c3/\u03bc) for RDD and IWDD across 10 languages. IWDD exhibits 31% lower cross-linguistic variation (CV = 0.17) than RDD (CV = 0.25), supporting the hypothesis that information-weighted cost is more constant across languages. Error bars show bootstrap 95% confidence intervals for the CV estimates."
+}

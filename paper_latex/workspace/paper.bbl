@@ -1,0 +1,115 @@
+\begin{thebibliography}{17}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bentz et~al.(2016)Bentz, Alikaniotis, Cysouw, and Hall]{Bentz2016}
+Christian Bentz, Dimitrios Alikaniotis, Michael Cysouw, and David Hall.
+\newblock A comparison between morphological complexity measures: Typological
+  data vs. language corpora.
+\newblock In \emph{Proceedings of the Workshop on Computational Linguistics for
+  Linguistic Complexity (CL4LC)}, pages 142--153, 2016.
+
+\bibitem[\c{C}\"{o}ltekin and Rama(2022)]{Coltekin2022}
+\c{C}a\u{g}r{\i} \c{C}\"{o}ltekin and Taraka Rama.
+\newblock What do complexity measures measure? correlating and validating
+  corpus-based measures of morphological complexity.
+\newblock \emph{arXiv preprint arXiv:2204.05056}, 2022.
+
+\bibitem[Dyer(2023)]{Dyer2023}
+Emily Dyer.
+\newblock Revisiting dependency length and intervener complexity minimisation
+  on a parallel corpus in 35 languages.
+\newblock In \emph{Proceedings of the Society for Computation in Linguistics},
+  volume~6, 2023.
+
+\bibitem[Futrell(2017)]{Futrell2017}
+Richard Futrell.
+\newblock \emph{Memory and locality in natural language}.
+\newblock PhD thesis, MIT, 2017.
+
+\bibitem[Futrell(2019)]{Futrell2019a}
+Richard Futrell.
+\newblock Information-theoretic locality properties of natural language.
+\newblock In \emph{Proceedings of the First Workshop on Quantitative Syntax
+  (Quasy, SyntaxFest 2019)}, pages 2--15, 2019.
+
+\bibitem[Futrell et~al.(2019)Futrell, Qian, Gibson, Fedorenko, and
+  Blank]{Futrell2019b}
+Richard Futrell, Peng Qian, Edward Gibson, Evelina Fedorenko, and Idan Blank.
+\newblock Syntactic dependencies correspond to word pairs with high mutual
+  information.
+\newblock In \emph{Proceedings of the Fifth International Conference on
+  Dependency Linguistics (Depling)}, 2019.
+
+\bibitem[Gibson(1998)]{Gibson1998}
+Edward Gibson.
+\newblock Linguistic complexity: Locality of search and processing.
+\newblock In \emph{Proceedings of the 24th Annual Meeting of the Berkeley
+  Linguistics Society}, 1998.
+
+\bibitem[Gibson(2000)]{Gibson2000}
+Edward Gibson.
+\newblock The dependency locality theory: A distance-based theory of linguistic
+  complexity.
+\newblock \emph{Language and Cognitive Processes}, 15\penalty0 (1):\penalty0
+  1--46, 2000.
+
+\bibitem[Hahn et~al.(2021)Hahn, Degen, and Futrell]{Hahn2021}
+Michael Hahn, Judith Degen, and Richard Futrell.
+\newblock Modeling word and morpheme order in natural language as an efficient
+  tradeoff of memory and surprisal.
+\newblock \emph{Psychological Review}, 128\penalty0 (3):\penalty0 447--472,
+  2021.
+\newblock \doi{10.1037/rev0000269}.
+
+\bibitem[Hale(2001)]{Hale2001}
+John Hale.
+\newblock A probabilistic earley parser as a psycholinguistic model.
+\newblock In \emph{Proceedings of NAACL}, volume~1, pages 1--8, 2001.
+
+\bibitem[Haspelmath(2008)]{Haspelmath2008}
+Martin Haspelmath.
+\newblock Parametric versus functional explanations of syntactic universals.
+\newblock In \emph{The Limits of Syntactic Variation}, pages 75--107. 2008.
+
+\bibitem[Hudson(1995)]{Hudson1995}
+Richard Hudson.
+\newblock Measuring syntactic difficulty.
+\newblock 1995.
+
+\bibitem[Levy(2008)]{Levy2008}
+Roger Levy.
+\newblock Expectation-based syntactic comprehension.
+\newblock \emph{Cognition}, 106\penalty0 (3):\penalty0 1126--1177, 2008.
+\newblock \doi{10.1016/j.cognition.2007.07.006}.
+
+\bibitem[Liu(2008)]{Liu2008}
+Haitao Liu.
+\newblock Dependency distance as a metric of language comprehension difficulty.
+\newblock \emph{Journal of Cognitive Science}, 9\penalty0 (2):\penalty0
+  159--191, 2008.
+
+\bibitem[Nivre et~al.(2020)]{Nivre2020}
+Joakim Nivre et~al.
+\newblock Universal dependencies v2: An evergrowing multilingual treebank
+  collection.
+\newblock In \emph{Proceedings of LREC}, 2020.
+
+\bibitem[Steiger(1980)]{Steiger1980}
+James~H. Steiger.
+\newblock Tests for comparing elements of a correlation matrix.
+\newblock \emph{Psychological Bulletin}, 87\penalty0 (2):\penalty0 245--251,
+  1980.
+\newblock \doi{10.1037/0033-2909.87.2.245}.
+
+\bibitem[Yu et~al.(2019)Yu, Falenska, and Kuhn]{Yu2019}
+Xiulin Yu, Agnieszka Falenska, and Jonas Kuhn.
+\newblock Dependency length minimization vs. word order constraints: An
+  empirical study on 55 treebanks.
+\newblock In \emph{Proceedings of the First Workshop on Quantitative Syntax
+  (Quasy, SyntaxFest 2019)}, pages 89--97, 2019.
+
+\end{thebibliography}

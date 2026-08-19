@@ -1,0 +1,50 @@
+This is BibTeX, Version 0.99d (TeX Live 2022/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: paper.aux
+The style file: plainnat.bst
+Database file #1: references.bib
+Warning--can't use both volume and number fields in Dyer2023
+Warning--empty publisher in Haspelmath2008
+Warning--empty journal in Hudson1995
+You've used 17 entries,
+            2773 wiz_defined-function locations,
+            706 strings with 7670 characters,
+and the built_in function-call counts, 7301 in all, are:
+= -- 660
+> -- 298
+< -- 20
++ -- 107
+- -- 90
+* -- 506
+:= -- 1087
+add.period$ -- 55
+call.type$ -- 17
+change.case$ -- 79
+chr.to.int$ -- 17
+cite$ -- 37
+duplicate$ -- 399
+empty$ -- 695
+format.name$ -- 110
+if$ -- 1571
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 16
+newline$ -- 96
+num.names$ -- 68
+pop$ -- 187
+preamble$ -- 1
+purify$ -- 63
+quote$ -- 0
+skip$ -- 284
+stack$ -- 0
+substring$ -- 274
+swap$ -- 60
+text.length$ -- 7
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 187
+warning$ -- 3
+while$ -- 76
+width$ -- 0
+write$ -- 229
+(There were 3 warnings)
