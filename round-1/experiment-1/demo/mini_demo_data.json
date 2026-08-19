@@ -1,0 +1,36 @@
+{
+  "experiment_config": {
+    "description": "Pilot IWDD computation on UD treebanks - mini demo dataset",
+    "max_sentences": 10,
+    "min_sentence_len": 3,
+    "max_sentence_len": 50,
+    "remove_punctuation": true,
+    "surprisal_method": "n-gram approximation (bigram)",
+    "ngram_n": 2
+  },
+  "languages": {
+    "en": {
+      "name": "English",
+      "treebank_code": "ewt",
+      "morph_richness": 0.5,
+      "conllu_data": "# sent_id = en-1\n# text = The cat sat\n1\tThe\tthe\tDET\tDT\t_\t2\tdet\t_\t_\n2\tcat\tcat\tNOUN\tNN\t_\t3\tnsubj\t_\t_\n3\tsat\tsit\tVERB\tVBD\t_\t0\troot\t_\t_\n\n# sent_id = en-2\n# text = I eat apples\n1\tI\tI\tPRON\tPRP\t_\t2\tnsubj\t_\t_\n2\teat\teat\tVERB\tVBP\t_\t0\troot\t_\t_\n3\tapples\tapple\tNOUN\tNNS\t_\t2\tobj\t_\t_\n\n# sent_id = en-3\n# text = She reads books\n1\tShe\tshe\tPRON\tPRP\t_\t2\tnsubj\t_\t_\n2\treads\tread\tVERB\tVBZ\t_\t0\troot\t_\t_\n3\tbooks\tbook\tNOUN\tNNS\t_\t2\tobj\t_\t_\n"
+    },
+    "de": {
+      "name": "German",
+      "treebank_code": "gsd",
+      "morph_richness": 2.0,
+      "conllu_data": "# sent_id = de-1\n# text = Der Katze saß\n1\tDer\tden\tDET\tART\t_\t2\tdet\t_\t_\n2\tKatze\tKatze\tNOUN\tNN\t_\t3\tnsubj\t_\t_\n3\tsaß\tsitzen\tVERB\tVVFIN\t_\t0\troot\t_\t_\n\n# sent_id = de-2\n# text = Ich esse Äpfel\n1\tIch\tich\tPRON\tPRP\t_\t2\tnsubj\t_\t_\n2\tesse\tenessen\tVERB\tVVFIN\t_\t0\troot\t_\t_\n3\tÄpfel\tApfel\tNOUN\tNN\t_\t2\tobj\t_\t_\n"
+    },
+    "tr": {
+      "name": "Turkish",
+      "treebank_code": "imst",
+      "morph_richness": 3.0,
+      "conllu_data": "# sent_id = tr-1\n# text = Kedi hızlı koşuyor\n1\tKedi\tkedi\tNOUN\tNN\t_\t3\tnsubj\t_\t_\n2\thızlı\thızlı\tADJ\tJJ\t_\t3\tamod\t_\t_\n3\tkoşuyor\tkoş\tVERB\tVVFIN\t_\t0\troot\t_\t_\n\n# sent_id = tr-2\n# text = Ali kitap okuyor\n1\tAli\tAli\tPROPN\tNNP\t_\t3\tnsubj\t_\t_\n2\tkitap\tkitap\tNOUN\tNN\t_\t3\tobj\t_\t_\n3\tokuyor\toku\tVERB\tVVFIN\t_\t0\troot\t_\t_\n"
+    }
+  },
+  "expected_output": {
+    "en": {"rdd": 1.0, "iwdd": 1.57},
+    "de": {"rdd": 1.0, "iwdd": 1.24},
+    "tr": {"rdd": 1.5, "iwdd": 1.65}
+  }
+}
